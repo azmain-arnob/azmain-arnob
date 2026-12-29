@@ -1,178 +1,32 @@
-<!-- =========================================================
-     AZMAIN IQTIDAR ARNOB | GITHUB PROFILE README
-     Recruiter-focused | Dynamic | Minimal | Project-driven
-========================================================== -->
+<img src="./scanner.svg" alt="Biometric scan — Azmain Iqtidar Arnob, software engineer, Dhaka" width="100%">
 
-<div align="center">
-
-<img src="./scanner.svg" alt="Azmain Iqtidar Arnob | Software Engineer | Dhaka, Bangladesh" width="100%">
-
-<img src="./ticker.svg" alt="CSE Graduate, North South University, September 2026. Research Assistant. Python, backend development, real-time systems and applied AI." width="100%">
-
-<p>
-  <a href="https://azmain-arnob.github.io">
-    <img src="./badge-portfolio.svg" alt="Portfolio">
-  </a>
-  <a href="https://www.linkedin.com/in/azmain-arnob7/">
-    <img src="./badge-linkedin.svg" alt="LinkedIn">
-  </a>
-  <a href="mailto:ornobazmain@gmail.com">
-    <img src="./badge-email.svg" alt="Email">
-  </a>
-  <a href="https://x.com/Azmain_7">
-    <img src="./badge-x.svg" alt="X">
-  </a>
-</p>
-
-</div>
-
----
-
-## `01` / About Me
-
-I'm **Azmain Iqtidar Arnob**, a Computer Science and Engineering graduate from **North South University, Bangladesh** (September 2026).
-
-I enjoy building practical software, understanding how systems work behind the interface, and turning ideas into working applications.
-
-My experience comes primarily from academic projects, collaborative development, and ongoing research.
-
-- **Currently:** Research Assistant at North South University.
-- **Primary language:** Python.
-- **Interests:** Backend Engineering, Software Systems, Applied AI and Problem Solving.
-- **Recognition:** Best Innovative Idea Award — NSU Capstone Showcase 2026.
-- **Looking for:** Entry-level Software Engineering opportunities.
-
----
-
-## `02` / Technical Stack
-
-**Core Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,mysql&theme=dark" alt="Programming languages">
-</p>
-
-**Backend & Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,django,nodejs,express,html,css,tailwind&theme=dark" alt="Development technologies">
-</p>
-
-**Databases & Infrastructure**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,linux,aws&theme=dark" alt="Databases and infrastructure">
-</p>
-
-**AI / Machine Learning**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="AI and machine learning">
-</p>
-
-<sub>Technologies above reflect a combination of coursework, project implementation and hands-on exposure, not equal proficiency in every tool.</sub>
-
----
-
-## `03` / Selected Projects
-
-<img src="./projects.svg" alt="Selected projects: LabDesk, HAMS, Travelmate BD, VisionGuard and PhantomFill" width="100%">
-
-### Featured Work
-
-| Project | What I worked on |
-|---|---|
-| **LabDesk** | LAN-based computer lab management, real-time monitoring, remote control and exam lockdown. |
-| **HAMS** | Hospital appointment management with role-based access, authentication and booking validation. |
-| **Travelmate BD** | AI-powered regional tourism chatbot using RAG, document retrieval and personalized recommendations. |
-| **VisionGuard** | Multi-label retinal disease detection using machine learning and deep learning. |
-| **PhantomFill** | Instance-aware object removal and background reconstruction with a residual-aware evaluation metric. |
-
-<sub>LabDesk received the Best Innovative Idea Award at the NSU Capstone Showcase 2026.</sub>
+<img src="./ticker.svg" alt="Final-year CSE student at North South University, graduating October 2026. Python backend, real-time desktop systems, applied AI. Open to entry-level roles in Dhaka." width="100%">
 
 <p align="center">
-  <a href="https://github.com/intelligentlab-ai/labdesk">
-    <img src="https://img.shields.io/badge/Explore-LabDesk-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore LabDesk">
-  </a>
-  <a href="https://azmain-arnob.github.io">
-    <img src="https://img.shields.io/badge/Explore-All%20Projects-161B22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore all projects">
-  </a>
+  <a href="https://azmain-arnob.github.io"><img src="./badge-portfolio.svg" alt="Portfolio: azmain-arnob.github.io"></a>
+  <a href="https://www.linkedin.com/in/azmain-arnob7/"><img src="./badge-linkedin.svg" alt="LinkedIn: azmain-arnob7"></a>
+  <a href="mailto:ornobazmain@gmail.com"><img src="./badge-email.svg" alt="Email: ornobazmain@gmail.com"></a>
+  <a href="https://x.com/Azmain_7"><img src="./badge-x.svg" alt="X: @Azmain_7"></a>
 </p>
 
----
+<h3 align="center">Stack</h3>
 
-## `04` / Research & Recognition
+<img src="./stack.svg" alt="Python, Java, C++, JavaScript, SQL, Flask, Django, REST APIs, Socket.IO, WebRTC, Electron, Jinja2, Tailwind, MongoDB, MySQL, SQLite, PyTorch, TensorFlow, scikit-learn, XGBoost, OpenCV, RAG, vector databases, LLM integration, AWS, Git, Linux, Colab" width="100%">
 
-**Research Assistant**  
-North South University | October 2026 – Present
+<h3 align="center">Projects</h3>
 
-Working under a university faculty member as a Research Assistant.
+<img src="./projects.svg" alt="LabDesk, HAMS, Travelmate BD and VisionGuard" width="100%">
 
-**Best Innovative Idea Award**  
-NSU CSE 499 Capstone Showcase | 2026
 
-Recognized for LabDesk, a practical solution for computer lab monitoring and examination management.
 
----
+<h3 align="center">GitHub, live</h3>
 
-## `05` / Problem Solving
+<img src="https://raw.githubusercontent.com/azmain-arnob/azmain-arnob/assets/images/stats.svg" alt="Live GitHub statistics" width="100%">
 
-I believe consistent problem-solving matters more than collecting technology badges.
+<h3 align="center">Every commit is a brick</h3>
 
-Currently building a regular LeetCode practice habit, focusing on data structures, algorithms and writing better solutions.
+<img src="https://raw.githubusercontent.com/azmain-arnob/azmain-arnob/assets/images/breakout.svg" alt="Breakout played on my contribution graph" width="100%">
 
 <p align="center">
-  <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LeetCode-Active%20Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode practice">
-  </a>
+  <sub>Dhaka, Bangladesh &nbsp;·&nbsp; open to entry-level software engineering roles</sub>
 </p>
-
-<sub>My goal is consistent improvement, not inflated problem counts.</sub>
-
----
-
-## `06` / GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=azmain-arnob&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/azmain-arnob/azmain-arnob/assets/images/stats.svg" alt="Live GitHub statistics" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=azmain-arnob&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%">
-</p>
-
----
-
-## `07` / Beyond the Code
-
-Outside software development, I enjoy:
-
-- **Cycling:** Group rides and occasionally leading routes.
-- **Sports:** Participating in and helping organize local football and cricket tournaments.
-- **Continuous Learning:** Currently working on German and IELTS preparation.
-
-I value consistency, curiosity and learning through practice.
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=azmain-arnob&style=flat-square&color=blue&label=PROFILE+VISITORS" alt="Profile visitors">
-
-<br><br>
-
-**Every commit is a brick. Every project is a lesson.**
-
-<sub>Dhaka, Bangladesh · Open to Software Engineering Opportunities</sub>
-
-<br>
-
-<a href="mailto:ornobazmain@gmail.com">Let's connect</a> ·
-<a href="https://azmain-arnob.github.io">Portfolio</a> ·
-<a href="https://www.linkedin.com/in/azmain-arnob7/">LinkedIn</a>
-
-</div>
