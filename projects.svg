@@ -1,309 +1,377 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1194" height="742" viewBox="0 0 1194 742" role="img" aria-label="Five software and research projects: HAMS, LabDesk, Travelmate BD, VisionGuard and PhantomFill">
+<svg xmlns="http://www.w3.org/2000/svg" width="1194" height="490" viewBox="0 0 1194 490" role="img" aria-label="Animated slideshow of five software projects and thesis">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#071329"/>
+    <stop stop-color="#09162D"/>
     <stop offset="1" stop-color="#030813"/>
   </linearGradient>
   <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0D1C38"/>
-    <stop offset="1" stop-color="#071226"/>
-  </linearGradient>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#7FE3FF" stop-opacity="0"/>
-    <stop offset=".5" stop-color="#7FE3FF" stop-opacity=".13"/>
-    <stop offset="1" stop-color="#7FE3FF" stop-opacity="0"/>
+    <stop stop-color="#102344"/>
+    <stop offset="1" stop-color="#071329"/>
   </linearGradient>
   <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-    <path d="M30 0H0V30" fill="none" stroke="#3E8CFF" stroke-opacity=".07" stroke-width=".6"/>
+    <path d="M30 0H0V30" fill="none" stroke="#3E8CFF" stroke-opacity=".08"/>
   </pattern>
   <style>
-    .project { cursor:pointer; }
-    .panel { fill:url(#panel); stroke:#1B2C4E; stroke-width:1; transition:stroke .25s ease; }
-    .project:hover .panel { stroke:#7FE3FF; }
-    .heading { font:700 21px 'Segoe UI',Arial,sans-serif; fill:#EAF2FF; }
-    .eyebrow { font:600 9.5px ui-monospace,monospace; fill:#5A9BEF; letter-spacing:1.35px; }
-    .body { font:400 11.2px ui-monospace,monospace; fill:#A9BDDA; }
-    .tag { font:600 9.5px ui-monospace,monospace; fill:#A9CBF5; letter-spacing:.3px; }
-    .number { font:600 25px ui-monospace,monospace; fill:#20385E; }
-    .visual-label { font:600 8px ui-monospace,monospace; fill:#83B8F5; letter-spacing:1px; }
-    .card { opacity:0; animation:appear .8s ease-out forwards; }
-    .n1 { animation-delay:.1s; }
-    .n2 { animation-delay:.25s; }
-    .n3 { animation-delay:.4s; }
-    .n4 { animation-delay:.55s; }
-    .n5 { animation-delay:.7s; }
-    @keyframes appear {
-      from { opacity:0; transform:translateY(12px); }
-      to { opacity:1; transform:translateY(0); }
+    .slide { animation-duration:25s; animation-iteration-count:infinite; }
+    .s0 { animation-name:p0; }
+    .s1 { animation-name:p1; }
+    .s2 { animation-name:p2; }
+    .s3 { animation-name:p3; }
+    .s4 { animation-name:p4; }
+
+    @keyframes p0 {
+      0%,18% {opacity:1;visibility:visible}
+      20%,100% {opacity:0;visibility:hidden}
     }
-    .scan { animation:scan 4s linear infinite; }
-    @keyframes scan {
-      0% { transform:translateY(0); opacity:0; }
-      15% { opacity:.8; }
-      85% { opacity:.8; }
-      100% { transform:translateY(90px); opacity:0; }
+    @keyframes p1 {
+      0%,18% {opacity:0;visibility:hidden}
+      20%,38% {opacity:1;visibility:visible}
+      40%,100% {opacity:0;visibility:hidden}
     }
-    .pulse { animation:pulse 2s ease-in-out infinite; }
-    @keyframes pulse { 50% { opacity:.35; } }
-    .draw { stroke-dasharray:400; stroke-dashoffset:400; animation:draw 2.2s ease-out forwards; }
-    @keyframes draw { to { stroke-dashoffset:0; } }
+    @keyframes p2 {
+      0%,38% {opacity:0;visibility:hidden}
+      40%,58% {opacity:1;visibility:visible}
+      60%,100% {opacity:0;visibility:hidden}
+    }
+    @keyframes p3 {
+      0%,58% {opacity:0;visibility:hidden}
+      60%,78% {opacity:1;visibility:visible}
+      80%,100% {opacity:0;visibility:hidden}
+    }
+    @keyframes p4 {
+      0%,78% {opacity:0;visibility:hidden}
+      80%,98% {opacity:1;visibility:visible}
+      100% {opacity:0;visibility:hidden}
+    }
+
+    .heading {font:700 29px 'Segoe UI',Arial,sans-serif;fill:#EAF2FF}
+    .sub {font:600 10px ui-monospace,monospace;fill:#62A6F4;letter-spacing:1.7px}
+    .body {font:400 14px ui-monospace,monospace;fill:#B2C5E0}
+    .tag {font:600 10px ui-monospace,monospace;fill:#A9CBF5;letter-spacing:.5px}
+    .muted {font:600 10px ui-monospace,monospace;fill:#6382AD;letter-spacing:1.5px}
+    .num {font:700 38px ui-monospace,monospace;fill:#20385E}
+    .visual {fill:#09182F;stroke:#24446F;stroke-width:1.2}
+    .line {stroke:#4E91E6;stroke-width:1.5;fill:none}
+    .accent {fill:#7FE3FF}
+    .green {fill:#59D6B1}
+    .orange {fill:#E9B75D}
+    .tagbox {fill:#10294A;stroke:#315783;stroke-width:.8}
+    .slide-link {cursor:pointer}
+    .slide-link:hover .outer {stroke:#7FE3FF}
+    .outer {fill:url(#panel);stroke:#24446F;stroke-width:1.2}
   </style>
 </defs>
 
-<rect width="1194" height="742" fill="url(#bg)"/>
-<rect width="1194" height="742" fill="url(#grid)"/>
+<rect width="1194" height="490" fill="url(#bg)"/>
+<rect width="1194" height="490" fill="url(#grid)"/>
 
-<!-- 01 HAMS -->
-<a href="https://github.com/azmain-arnob/HAMS" target="_blank">
-<g class="project card n1" transform="translate(6 6)">
-  <rect class="panel" width="578" height="226" rx="12"/>
-  <path d="M12 35V12H35 M543 214H566V191" fill="none" stroke="#7FE3FF" stroke-opacity=".55" stroke-width="1.3"/>
-  <text x="552" y="43" text-anchor="end" class="number">01</text>
-  <text x="26" y="42" class="heading">HAMS</text>
-  <text x="26" y="62" class="eyebrow">HOSPITAL APPOINTMENT MANAGEMENT SYSTEM</text>
-  <rect x="26" y="73" width="58" height="1" fill="#3E8CFF" opacity=".6"/>
-  <text x="26" y="100" class="body">Role-based workflows for patients, doctors and admins.</text>
-  <text x="26" y="118" class="body">bcrypt hashing and session-based access control;</text>
-  <text x="26" y="136" class="body">server-side booking validation, four-stage appointment</text>
-  <text x="26" y="154" class="body">lifecycle, prescriptions and MongoDB admin analytics.</text>
-  <g transform="translate(26 181)">
-    <rect width="48" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="24" y="14" text-anchor="middle" class="tag">FLASK</text>
-    <rect x="55" width="76" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="93" y="14" text-anchor="middle" class="tag">MONGODB</text>
-    <rect x="138" width="68" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="172" y="14" text-anchor="middle" class="tag">TAILWIND</text>
-    <rect x="213" width="56" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="241" y="14" text-anchor="middle" class="tag">BCRYPT</text>
+<!-- SLIDE 1: HAMS -->
+<a class="slide slide-link s0" href="https://github.com/azmain-arnob/HAMS" target="_blank">
+  <rect class="outer" x="6" y="6" width="1182" height="478" rx="15"/>
+  <path d="M20 52V20H52 M1142 470H1174V438" fill="none" stroke="#7FE3FF" stroke-opacity=".65" stroke-width="1.5"/>
+  <text x="1145" y="63" text-anchor="end" class="num">01</text>
+  <text x="40" y="52" class="muted">PROJECT SHOWCASE / 01 — 05</text>
+  <text x="40" y="112" class="heading">HAMS</text>
+  <text x="40" y="139" class="sub">HOSPITAL APPOINTMENT MANAGEMENT SYSTEM</text>
+  <rect x="40" y="155" width="65" height="2" fill="#3E8CFF"/>
+
+  <text x="40" y="196" class="body">A role-based hospital appointment platform for patients,</text>
+  <text x="40" y="221" class="body">doctors and administrators. Features bcrypt hashing,</text>
+  <text x="40" y="246" class="body">session-based access control, server-side double-booking</text>
+  <text x="40" y="271" class="body">prevention, a four-stage appointment lifecycle, prescriptions</text>
+  <text x="40" y="296" class="body">and MongoDB aggregation for the admin dashboard.</text>
+
+  <text x="40" y="352" class="muted">TECH STACK</text>
+  <g transform="translate(40 370)">
+    <rect class="tagbox" width="75" height="27" rx="5"/>
+    <text x="37.5" y="18" text-anchor="middle" class="tag">PYTHON</text>
+    <rect class="tagbox" x="84" width="70" height="27" rx="5"/>
+    <text x="119" y="18" text-anchor="middle" class="tag">FLASK</text>
+    <rect class="tagbox" x="163" width="88" height="27" rx="5"/>
+    <text x="207" y="18" text-anchor="middle" class="tag">MONGODB</text>
+    <rect class="tagbox" x="260" width="105" height="27" rx="5"/>
+    <text x="312.5" y="18" text-anchor="middle" class="tag">TAILWIND CSS</text>
+    <rect class="tagbox" x="374" width="76" height="27" rx="5"/>
+    <text x="412" y="18" text-anchor="middle" class="tag">BCRYPT</text>
   </g>
-  <!-- Appointment calendar visual -->
-  <g transform="translate(407 76)">
-    <rect width="145" height="119" rx="9" fill="#071329" stroke="#24446F"/>
-    <text x="12" y="16" class="visual-label">APPOINTMENTS</text>
-    <path d="M10 25H135" stroke="#24446F"/>
-    <g fill="#5E9CEB" opacity=".85">
-      <rect x="12" y="34" width="25" height="19" rx="3"/>
-      <rect x="43" y="34" width="25" height="19" rx="3" opacity=".35"/>
-      <rect x="74" y="34" width="25" height="19" rx="3" opacity=".55"/>
-      <rect x="105" y="34" width="25" height="19" rx="3" opacity=".25"/>
+  <text x="40" y="447" class="sub">OPEN SOURCE REPOSITORY ↗</text>
+
+  <!-- Visual: hospital appointment dashboard -->
+  <g transform="translate(700 100)">
+    <rect class="visual" width="420" height="290" rx="12"/>
+    <text x="22" y="30" class="sub">APPOINTMENT DASHBOARD</text>
+    <path d="M20 45H400" stroke="#24446F"/>
+    <rect x="22" y="61" width="112" height="57" rx="7" fill="#122D4F" stroke="#315783"/>
+    <rect x="154" y="61" width="112" height="57" rx="7" fill="#122D4F" stroke="#315783"/>
+    <rect x="286" y="61" width="112" height="57" rx="7" fill="#122D4F" stroke="#315783"/>
+    <text x="34" y="83" class="muted">PATIENTS</text>
+    <text x="34" y="105" fill="#EAF2FF" font-size="20" font-family="monospace">128</text>
+    <text x="166" y="83" class="muted">DOCTORS</text>
+    <text x="166" y="105" fill="#EAF2FF" font-size="20" font-family="monospace">24</text>
+    <text x="298" y="83" class="muted">BOOKINGS</text>
+    <text x="298" y="105" fill="#EAF2FF" font-size="20" font-family="monospace">056</text>
+    <text x="23" y="148" class="muted">UPCOMING APPOINTMENTS</text>
+    <g font-family="monospace" font-size="10">
+      <rect x="22" y="161" width="376" height="34" rx="5" fill="#10294A"/>
+      <circle cx="39" cy="178" r="5" class="green"/>
+      <text x="54" y="182" fill="#C4D8F1">PATIENT / CARDIOLOGY</text>
+      <text x="380" y="182" text-anchor="end" fill="#59D6B1">CONFIRMED</text>
+      <rect x="22" y="203" width="376" height="34" rx="5" fill="#10294A"/>
+      <circle cx="39" cy="220" r="5" class="orange"/>
+      <text x="54" y="224" fill="#C4D8F1">PATIENT / DERMATOLOGY</text>
+      <text x="380" y="224" text-anchor="end" fill="#E9B75D">PENDING</text>
     </g>
-    <g fill="#A9CBF5" font-size="7" text-anchor="middle" font-family="monospace">
-      <text x="24" y="46">MON</text><text x="55" y="46">TUE</text>
-      <text x="86" y="46">WED</text><text x="117" y="46">THU</text>
-    </g>
-    <rect x="12" y="62" width="120" height="15" rx="3" fill="#10294A"/>
-    <circle cx="21" cy="69.5" r="3" fill="#59D6B1"/>
-    <text x="30" y="72" fill="#B6CCE9" font-size="7.5" font-family="monospace">CONFIRMED</text>
-    <rect x="12" y="83" width="120" height="15" rx="3" fill="#10294A"/>
-    <circle cx="21" cy="90.5" r="3" fill="#E9B75D"/>
-    <text x="30" y="93" fill="#B6CCE9" font-size="7.5" font-family="monospace">PENDING</text>
+    <path d="M22 257H398" stroke="#24446F"/>
+    <text x="22" y="276" class="muted">SECURE ROLE-BASED WORKFLOW</text>
   </g>
-  <rect class="scan" x="407" y="76" width="145" height="2" fill="#7FE3FF" opacity=".6"/>
-</g>
 </a>
 
-<!-- 02 LabDesk -->
-<a href="https://github.com/intelligentlab-ai/labdesk" target="_blank">
-<g class="project card n2" transform="translate(610 6)">
-  <rect class="panel" width="578" height="226" rx="12"/>
-  <path d="M12 35V12H35 M543 214H566V191" fill="none" stroke="#7FE3FF" stroke-opacity=".55" stroke-width="1.3"/>
-  <text x="552" y="43" text-anchor="end" class="number">02</text>
-  <text x="26" y="42" class="heading">LabDesk</text>
-  <text x="26" y="62" class="eyebrow">CSE 499 // CAPSTONE // BEST INNOVATIVE IDEA</text>
-  <rect x="26" y="73" width="58" height="1" fill="#3E8CFF" opacity=".6"/>
-  <text x="26" y="100" class="body">Open-source Windows suite for LAN lab monitoring,</text>
-  <text x="26" y="118" class="body">remote control and exam lockdown. Co-developed</text>
-  <text x="26" y="136" class="body">frontend and backend; peer-to-peer WebRTC streaming,</text>
-  <text x="26" y="154" class="body">URL allowlists and SYSTEM-level safe-state restore.</text>
-  <g transform="translate(26 181)">
-    <rect width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="32.5" y="14" text-anchor="middle" class="tag">ELECTRON</text>
-    <rect x="72" width="73" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="108.5" y="14" text-anchor="middle" class="tag">SOCKET.IO</text>
-    <rect x="152" width="60" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="182" y="14" text-anchor="middle" class="tag">WEBRTC</text>
-    <rect x="219" width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="251.5" y="14" text-anchor="middle" class="tag">SQLITE</text>
+<!-- SLIDE 2: LabDesk -->
+<a class="slide slide-link s1" href="https://github.com/intelligentlab-ai/labdesk" target="_blank">
+  <rect class="outer" x="6" y="6" width="1182" height="478" rx="15"/>
+  <path d="M20 52V20H52 M1142 470H1174V438" fill="none" stroke="#7FE3FF" stroke-opacity=".65" stroke-width="1.5"/>
+  <text x="1145" y="63" text-anchor="end" class="num">02</text>
+  <text x="40" y="52" class="muted">PROJECT SHOWCASE / 02 — 05</text>
+  <text x="40" y="112" class="heading">LabDesk</text>
+  <text x="40" y="139" class="sub">LAN CLASSROOM MANAGEMENT &amp; EXAM LOCKDOWN</text>
+  <rect x="40" y="155" width="65" height="2" fill="#3E8CFF"/>
+
+  <text x="40" y="196" class="body">Open-source Windows suite for LAN lab monitoring,</text>
+  <text x="40" y="221" class="body">remote control and exam lockdown. Co-developed frontend</text>
+  <text x="40" y="246" class="body">and backend, implemented peer-to-peer WebRTC screen</text>
+  <text x="40" y="271" class="body">streaming, URL allowlists, USB/Bluetooth restrictions,</text>
+  <text x="40" y="296" class="body">application whitelisting and SYSTEM-level safe-state restore.</text>
+
+  <text x="40" y="352" class="muted">TECH STACK</text>
+  <g transform="translate(40 370)">
+    <rect class="tagbox" width="85" height="27" rx="5"/>
+    <text x="42.5" y="18" text-anchor="middle" class="tag">ELECTRON</text>
+    <rect class="tagbox" x="94" width="88" height="27" rx="5"/>
+    <text x="138" y="18" text-anchor="middle" class="tag">NODE.JS</text>
+    <rect class="tagbox" x="191" width="93" height="27" rx="5"/>
+    <text x="237.5" y="18" text-anchor="middle" class="tag">SOCKET.IO</text>
+    <rect class="tagbox" x="293" width="80" height="27" rx="5"/>
+    <text x="333" y="18" text-anchor="middle" class="tag">WEBRTC</text>
+    <rect class="tagbox" x="382" width="78" height="27" rx="5"/>
+    <text x="421" y="18" text-anchor="middle" class="tag">SQLITE</text>
   </g>
-  <!-- Connected classroom screens -->
-  <g transform="translate(407 77)">
-    <text x="72" y="0" text-anchor="middle" class="visual-label">CLASSROOM NETWORK</text>
-    <path d="M72 22V44 M72 44L25 64 M72 44L72 64 M72 44L119 64" stroke="#4B91E8" stroke-width="1.4" fill="none" class="draw"/>
-    <rect x="47" y="10" width="50" height="28" rx="4" fill="#10294A" stroke="#5E9CEB"/>
-    <rect x="52" y="15" width="40" height="16" rx="2" fill="#183C68"/>
-    <circle cx="72" cy="23" r="3" fill="#7FE3FF" class="pulse"/>
+  <text x="40" y="447" class="sub">BEST INNOVATIVE IDEA AWARD · OPEN SOURCE v1.0.0</text>
+
+  <!-- Visual: connected lab PCs -->
+  <g transform="translate(700 100)">
+    <rect class="visual" width="420" height="290" rx="12"/>
+    <text x="22" y="30" class="sub">LIVE CLASSROOM NETWORK</text>
+    <path d="M20 45H400" stroke="#24446F"/>
+    <rect x="155" y="61" width="110" height="54" rx="7" fill="#15375C" stroke="#5E9CEB"/>
+    <rect x="165" y="70" width="90" height="34" rx="3" fill="#071329"/>
+    <circle cx="210" cy="87" r="6" class="accent"/>
+    <text x="210" y="128" text-anchor="middle" class="muted">TEACHER CONSOLE</text>
+    <path d="M210 115V150 M75 150H345 M75 150V172 M210 150V172 M345 150V172" class="line"/>
     <g fill="#10294A" stroke="#5E9CEB">
-      <rect x="3" y="63" width="43" height="31" rx="4"/>
-      <rect x="51" y="63" width="43" height="31" rx="4"/>
-      <rect x="99" y="63" width="43" height="31" rx="4"/>
+      <rect x="32" y="172" width="86" height="60" rx="6"/>
+      <rect x="167" y="172" width="86" height="60" rx="6"/>
+      <rect x="302" y="172" width="86" height="60" rx="6"/>
     </g>
-    <g fill="#244E7D">
-      <rect x="8" y="68" width="33" height="19" rx="2"/>
-      <rect x="56" y="68" width="33" height="19" rx="2"/>
-      <rect x="104" y="68" width="33" height="19" rx="2"/>
+    <g fill="#071329">
+      <rect x="40" y="180" width="70" height="43" rx="3"/>
+      <rect x="175" y="180" width="70" height="43" rx="3"/>
+      <rect x="310" y="180" width="70" height="43" rx="3"/>
     </g>
     <g fill="#59D6B1">
-      <circle cx="12" cy="99" r="2.5"/><circle cx="60" cy="99" r="2.5"/><circle cx="108" cy="99" r="2.5"/>
+      <circle cx="49" cy="214" r="3"/><circle cx="184" cy="214" r="3"/><circle cx="319" cy="214" r="3"/>
     </g>
-    <text x="72" y="114" text-anchor="middle" fill="#82B6F0" font-size="7.5" font-family="monospace">LIVE PEER CONNECTIONS</text>
+    <g fill="#9FC3EE" font-family="monospace" font-size="9" text-anchor="middle">
+      <text x="75" y="249">PC-01</text>
+      <text x="210" y="249">PC-02</text>
+      <text x="345" y="249">PC-03</text>
+    </g>
+    <rect x="22" y="264" width="376" height="15" rx="4" fill="#153A35"/>
+    <text x="210" y="275" text-anchor="middle" fill="#77E0BC" font-size="9" font-family="monospace">ALL CLIENTS CONNECTED · EXAM CONTROL READY</text>
   </g>
-</g>
 </a>
 
-<!-- 03 Travelmate BD -->
-<a href="https://github.com/azmain-arnob/Regional-Travelmate-Chatbot" target="_blank">
-<g class="project card n3" transform="translate(6 258)">
-  <rect class="panel" width="578" height="226" rx="12"/>
-  <path d="M12 35V12H35 M543 214H566V191" fill="none" stroke="#7FE3FF" stroke-opacity=".55" stroke-width="1.3"/>
-  <text x="552" y="43" text-anchor="end" class="number">03</text>
-  <text x="26" y="42" class="heading">Travelmate BD</text>
-  <text x="26" y="62" class="eyebrow">CSE 299 // RAG TOURISM ASSISTANT</text>
-  <rect x="26" y="73" width="58" height="1" fill="#3E8CFF" opacity=".6"/>
-  <text x="26" y="100" class="body">PDF/DOCX Q&amp;A using MiniLM embeddings and</text>
-  <text x="26" y="118" class="body">ChromaDB top-3 retrieval, with DeepSeek answering</text>
-  <text x="26" y="136" class="body">from retrieved context. Gradio tabs add a tour-budget</text>
-  <text x="26" y="154" class="body">calculator and psutil RAM/CPU monitoring.</text>
-  <g transform="translate(26 181)">
-    <rect width="55" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="27.5" y="14" text-anchor="middle" class="tag">PYTHON</text>
-    <rect x="62" width="77" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="100.5" y="14" text-anchor="middle" class="tag">LANGCHAIN</text>
-    <rect x="146" width="73" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="182.5" y="14" text-anchor="middle" class="tag">CHROMADB</text>
-    <rect x="226" width="57" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="254.5" y="14" text-anchor="middle" class="tag">GRADIO</text>
+<!-- SLIDE 3: Travelmate -->
+<a class="slide slide-link s2" href="https://github.com/azmain-arnob/Regional-Travelmate-Chatbot" target="_blank">
+  <rect class="outer" x="6" y="6" width="1182" height="478" rx="15"/>
+  <path d="M20 52V20H52 M1142 470H1174V438" fill="none" stroke="#7FE3FF" stroke-opacity=".65" stroke-width="1.5"/>
+  <text x="1145" y="63" text-anchor="end" class="num">03</text>
+  <text x="40" y="52" class="muted">PROJECT SHOWCASE / 03 — 05</text>
+  <text x="40" y="112" class="heading">Travelmate BD</text>
+  <text x="40" y="139" class="sub">RAG-POWERED BANGLADESH TOURISM ASSISTANT</text>
+  <rect x="40" y="155" width="65" height="2" fill="#3E8CFF"/>
+
+  <text x="40" y="196" class="body">A bilingual tourism assistant with document-based Q&amp;A</text>
+  <text x="40" y="221" class="body">over uploaded PDF/DOCX files. MiniLM embeddings and</text>
+  <text x="40" y="246" class="body">ChromaDB top-3 retrieval ground DeepSeek responses in</text>
+  <text x="40" y="271" class="body">retrieved context. Includes a tour-budget calculator and</text>
+  <text x="40" y="296" class="body">psutil RAM/CPU monitoring in a multi-tab Gradio app.</text>
+
+  <text x="40" y="352" class="muted">TECH STACK</text>
+  <g transform="translate(40 370)">
+    <rect class="tagbox" width="76" height="27" rx="5"/>
+    <text x="38" y="18" text-anchor="middle" class="tag">PYTHON</text>
+    <rect class="tagbox" x="85" width="91" height="27" rx="5"/>
+    <text x="130.5" y="18" text-anchor="middle" class="tag">LANGCHAIN</text>
+    <rect class="tagbox" x="185" width="91" height="27" rx="5"/>
+    <text x="230.5" y="18" text-anchor="middle" class="tag">CHROMADB</text>
+    <rect class="tagbox" x="285" width="89" height="27" rx="5"/>
+    <text x="329.5" y="18" text-anchor="middle" class="tag">HUGGING FACE</text>
+    <rect class="tagbox" x="383" width="77" height="27" rx="5"/>
+    <text x="421.5" y="18" text-anchor="middle" class="tag">GRADIO</text>
   </g>
-  <!-- Retrieval and chat visual -->
-  <g transform="translate(407 77)">
-    <text x="72" y="0" text-anchor="middle" class="visual-label">RETRIEVAL → ANSWER</text>
-    <g>
-      <rect x="2" y="14" width="40" height="35" rx="4" fill="#10294A" stroke="#4E8BE0"/>
-      <path d="M10 23H33 M10 29H30 M10 35H33" stroke="#83B8F5" stroke-width="1.2"/>
-      <text x="22" y="59" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">PDF / DOCX</text>
+  <text x="40" y="447" class="sub">DOCUMENT RETRIEVAL · GROUNDED GENERATION</text>
+
+  <!-- Visual: retrieval to answer -->
+  <g transform="translate(700 100)">
+    <rect class="visual" width="420" height="290" rx="12"/>
+    <text x="22" y="30" class="sub">RAG PIPELINE VISUALIZATION</text>
+    <path d="M20 45H400" stroke="#24446F"/>
+    <g transform="translate(20 75)">
+      <rect width="92" height="105" rx="7" fill="#10294A" stroke="#416B9C"/>
+      <path d="M25 25H67 M25 37H67 M25 49H58 M25 61H67" stroke="#83B8F5" stroke-width="2"/>
+      <text x="46" y="89" text-anchor="middle" class="muted">DOCUMENTS</text>
     </g>
-    <path d="M46 32H60" stroke="#67C9F4" stroke-width="1.5"/>
-    <path d="M56 28L61 32L56 36" fill="none" stroke="#67C9F4" stroke-width="1.5"/>
-    <g>
-      <rect x="64" y="14" width="37" height="35" rx="4" fill="#10294A" stroke="#4E8BE0"/>
-      <circle cx="75" cy="25" r="4" fill="#59D6B1"/>
-      <circle cx="90" cy="25" r="4" fill="#5E9CEB"/>
-      <circle cx="82" cy="38" r="4" fill="#E9B75D"/>
-      <text x="82" y="59" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">TOP-3</text>
+    <path d="M116 127H145 M139 121L146 127L139 133" class="line"/>
+    <g transform="translate(151 75)">
+      <rect width="92" height="105" rx="7" fill="#10294A" stroke="#416B9C"/>
+      <g fill="#5E9CEB">
+        <circle cx="27" cy="30" r="7"/><circle cx="64" cy="30" r="7"/>
+        <circle cx="46" cy="54" r="7"/><circle cx="27" cy="76" r="7"/>
+        <circle cx="64" cy="76" r="7"/>
+      </g>
+      <text x="46" y="96" text-anchor="middle" fill="#A9CBF5" font-size="8" font-family="monospace">TOP-3 RETRIEVAL</text>
     </g>
-    <path d="M105 32H117" stroke="#67C9F4" stroke-width="1.5"/>
-    <path d="M113 28L118 32L113 36" fill="none" stroke="#67C9F4" stroke-width="1.5"/>
-    <g>
-      <rect x="120" y="14" width="24" height="35" rx="4" fill="#10294A" stroke="#4E8BE0"/>
-      <path d="M125 24H139 M125 30H137 M125 36H139" stroke="#83B8F5" stroke-width="1"/>
-      <text x="132" y="59" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">LLM</text>
+    <path d="M247 127H276 M270 121L277 127L270 133" class="line"/>
+    <g transform="translate(282 75)">
+      <rect width="116" height="105" rx="7" fill="#10294A" stroke="#416B9C"/>
+      <circle cx="58" cy="36" r="18" fill="#153B62" stroke="#67C9F4"/>
+      <path d="M48 36H68 M58 26V46" stroke="#7FE3FF" stroke-width="2"/>
+      <text x="58" y="75" text-anchor="middle" class="muted">DEEPSEEK LLM</text>
+      <text x="58" y="89" text-anchor="middle" fill="#59D6B1" font-size="8" font-family="monospace">CONTEXT ONLY</text>
     </g>
-    <rect x="3" y="76" width="139" height="24" rx="5" fill="#10294A" stroke="#24446F"/>
-    <circle cx="14" cy="88" r="4" fill="#59D6B1"/>
-    <text x="24" y="91" fill="#B6CCE9" font-size="8" font-family="monospace">GROUNDED RESPONSE</text>
+    <rect x="20" y="208" width="378" height="48" rx="7" fill="#10294A" stroke="#315783"/>
+    <text x="36" y="228" class="muted">ASSISTANT RESPONSE</text>
+    <text x="36" y="245" fill="#B9D5F2" font-size="10" font-family="monospace">Bangla + English · Travel recommendations</text>
   </g>
-</g>
 </a>
 
-<!-- 04 VisionGuard -->
-<a href="https://github.com/azmain-arnob/VisionGuard" target="_blank">
-<g class="project card n4" transform="translate(610 258)">
-  <rect class="panel" width="578" height="226" rx="12"/>
-  <path d="M12 35V12H35 M543 214H566V191" fill="none" stroke="#7FE3FF" stroke-opacity=".55" stroke-width="1.3"/>
-  <text x="552" y="43" text-anchor="end" class="number">04</text>
-  <text x="26" y="42" class="heading">VisionGuard</text>
-  <text x="26" y="62" class="eyebrow">RETINAL DISEASE CLASSIFICATION // DEEP LEARNING</text>
-  <rect x="26" y="73" width="58" height="1" fill="#3E8CFF" opacity=".6"/>
-  <text x="26" y="100" class="body">Compared Random Forest, XGBoost, custom CNN and</text>
-  <text x="26" y="118" class="body">fine-tuned ResNet-50 across 45 imbalanced labels.</text>
-  <text x="26" y="136" class="body">Macro-F1: 0.265 vs 0.051; early stopping cut CNN</text>
-  <text x="26" y="154" class="body">training time by ~72%; Grad-CAM and profiling added.</text>
-  <g transform="translate(26 181)">
-    <rect width="66" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="33" y="14" text-anchor="middle" class="tag">PYTORCH</text>
-    <rect x="73" width="79" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="112.5" y="14" text-anchor="middle" class="tag">TENSORFLOW</text>
-    <rect x="159" width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="191.5" y="14" text-anchor="middle" class="tag">SKLEARN</text>
-    <rect x="231" width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="263.5" y="14" text-anchor="middle" class="tag">XGBOOST</text>
+<!-- SLIDE 4: VisionGuard -->
+<a class="slide slide-link s3" href="https://github.com/azmain-arnob/VisionGuard" target="_blank">
+  <rect class="outer" x="6" y="6" width="1182" height="478" rx="15"/>
+  <path d="M20 52V20H52 M1142 470H1174V438" fill="none" stroke="#7FE3FF" stroke-opacity=".65" stroke-width="1.5"/>
+  <text x="1145" y="63" text-anchor="end" class="num">04</text>
+  <text x="40" y="52" class="muted">PROJECT SHOWCASE / 04 — 05</text>
+  <text x="40" y="112" class="heading">VisionGuard</text>
+  <text x="40" y="139" class="sub">RETINAL DISEASE CLASSIFICATION</text>
+  <rect x="40" y="155" width="65" height="2" fill="#3E8CFF"/>
+
+  <text x="40" y="196" class="body">Compared Random Forest, XGBoost, a custom CNN and</text>
+  <text x="40" y="221" class="body">fine-tuned ResNet-50 across 45 labels under class imbalance.</text>
+  <text x="40" y="246" class="body">Achieved macro-F1 of 0.265 vs. 0.051; early stopping</text>
+  <text x="40" y="271" class="body">reduced CNN training time by approximately 72%.</text>
+  <text x="40" y="296" class="body">Added Grad-CAM explainability and time/memory profiling.</text>
+
+  <text x="40" y="352" class="muted">TECH STACK</text>
+  <g transform="translate(40 370)">
+    <rect class="tagbox" width="83" height="27" rx="5"/>
+    <text x="41.5" y="18" text-anchor="middle" class="tag">PYTORCH</text>
+    <rect class="tagbox" x="92" width="99" height="27" rx="5"/>
+    <text x="141.5" y="18" text-anchor="middle" class="tag">TENSORFLOW</text>
+    <rect class="tagbox" x="200" width="100" height="27" rx="5"/>
+    <text x="250" y="18" text-anchor="middle" class="tag">SCIKIT-LEARN</text>
+    <rect class="tagbox" x="309" width="88" height="27" rx="5"/>
+    <text x="353" y="18" text-anchor="middle" class="tag">XGBOOST</text>
   </g>
-  <!-- Retinal scan / Grad-CAM visual -->
-  <g transform="translate(407 77)">
-    <text x="72" y="0" text-anchor="middle" class="visual-label">RETINAL AI ANALYSIS</text>
-    <circle cx="72" cy="61" r="48" fill="#101D38" stroke="#4C83CB" stroke-width="1.2"/>
-    <circle cx="72" cy="61" r="38" fill="#351D35" stroke="#B75E70" stroke-opacity=".65"/>
-    <circle cx="72" cy="61" r="24" fill="#7A3548" opacity=".65"/>
-    <circle cx="72" cy="61" r="10" fill="#E2A16D" opacity=".85"/>
-    <g fill="none" stroke="#F0A2A0" stroke-width="1.1" opacity=".8">
-      <path d="M72 61L39 35 M72 61L31 67 M72 61L45 94 M72 61L102 32 M72 61L112 69 M72 61L91 98"/>
-      <path d="M72 61L57 29 M72 61L84 24 M72 61L105 87"/>
+  <text x="40" y="447" class="sub">MACRO-F1 · GRAD-CAM · MODEL PROFILING</text>
+
+  <!-- Visual: retinal scan -->
+  <g transform="translate(700 100)">
+    <rect class="visual" width="420" height="290" rx="12"/>
+    <text x="22" y="30" class="sub">RETINAL IMAGE ANALYSIS</text>
+    <path d="M20 45H400" stroke="#24446F"/>
+    <circle cx="210" cy="157" r="104" fill="#301C36" stroke="#A55B77" stroke-width="2"/>
+    <circle cx="210" cy="157" r="80" fill="#672E49" opacity=".8"/>
+    <circle cx="210" cy="157" r="48" fill="#A34E55" opacity=".7"/>
+    <circle cx="210" cy="157" r="17" fill="#E5A36D" opacity=".8"/>
+    <g stroke="#F1A4A2" stroke-width="2" fill="none" opacity=".85">
+      <path d="M210 157L143 102L120 81 M210 157L133 153L107 169 M210 157L151 210L132 239"/>
+      <path d="M210 157L280 101L306 82 M210 157L290 153L318 172 M210 157L269 211L288 238"/>
+      <path d="M210 157L180 77L171 65 M210 157L244 76L254 63"/>
+      <path d="M210 157L177 226L168 249 M210 157L247 226L257 246"/>
     </g>
-    <circle cx="72" cy="61" r="15" fill="#F6A54B" opacity=".15" class="pulse"/>
-    <circle cx="72" cy="61" r="5" fill="#F6A54B" opacity=".7"/>
-    <path d="M72 10V112 M21 61H123" stroke="#7FE3FF" stroke-opacity=".35" stroke-dasharray="3 4"/>
-    <rect x="108" y="92" width="34" height="13" rx="3" fill="#153A35" stroke="#3E9B7E"/>
-    <text x="125" y="101" text-anchor="middle" fill="#77E0BC" font-size="6.5" font-family="monospace">CAM</text>
+    <circle cx="210" cy="157" r="28" fill="#F5A34C" opacity=".16"/>
+    <path d="M210 58V256 M111 157H309" stroke="#7FE3FF" stroke-opacity=".4" stroke-dasharray="4 5"/>
+    <rect x="320" y="68" width="72" height="28" rx="5" fill="#153A35" stroke="#3E9B7E"/>
+    <text x="356" y="86" text-anchor="middle" fill="#77E0BC" font-size="10" font-family="monospace">GRAD-CAM</text>
+    <rect x="320" y="106" width="72" height="28" rx="5" fill="#10294A" stroke="#416B9C"/>
+    <text x="356" y="124" text-anchor="middle" fill="#A9CBF5" font-size="10" font-family="monospace">RESNET-50</text>
+    <text x="210" y="279" text-anchor="middle" class="muted">EXPLAINABLE DEEP LEARNING</text>
   </g>
-</g>
 </a>
 
-<!-- 05 PhantomFill Thesis -->
-<a href="https://github.com/MDMinhajul-Islam/CSE-498R-Directed-Research" target="_blank">
-<g class="project card n5" transform="translate(308 510)">
-  <rect class="panel" width="578" height="226" rx="12"/>
-  <path d="M12 35V12H35 M543 214H566V191" fill="none" stroke="#7FE3FF" stroke-opacity=".55" stroke-width="1.3"/>
-  <text x="552" y="43" text-anchor="end" class="number">05</text>
-  <text x="26" y="42" class="heading">PhantomFill</text>
-  <text x="26" y="62" class="eyebrow">CSE 498R // THESIS // DIRECTED RESEARCH</text>
-  <rect x="26" y="73" width="58" height="1" fill="#3E8CFF" opacity=".6"/>
-  <text x="26" y="100" class="body">Co-developed a multi-stage, instance-aware person-</text>
-  <text x="26" y="118" class="body">removal pipeline for crowded scenes, combining</text>
-  <text x="26" y="136" class="body">segmentation and image inpainting. Evaluated with</text>
-  <text x="26" y="154" class="body">PSNR, SSIM, LPIPS and residual-aware re-detection.</text>
-  <g transform="translate(26 181)">
-    <rect width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="32.5" y="14" text-anchor="middle" class="tag">PYTORCH</text>
-    <rect x="72" width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="104.5" y="14" text-anchor="middle" class="tag">YOLOV8</text>
-    <rect x="144" width="48" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="168" y="14" text-anchor="middle" class="tag">LAMA</text>
-    <rect x="199" width="87" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="242.5" y="14" text-anchor="middle" class="tag">STABLE DIFFUSION</text>
-    <rect x="293" width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
-    <text x="325.5" y="14" text-anchor="middle" class="tag">OPENCV</text>
+<!-- SLIDE 5: PhantomFill -->
+<a class="slide slide-link s4" href="https://github.com/MDMinhajul-Islam/CSE-498R-Directed-Research" target="_blank">
+  <rect class="outer" x="6" y="6" width="1182" height="478" rx="15"/>
+  <path d="M20 52V20H52 M1142 470H1174V438" fill="none" stroke="#7FE3FF" stroke-opacity=".65" stroke-width="1.5"/>
+  <text x="1145" y="63" text-anchor="end" class="num">05</text>
+  <text x="40" y="52" class="muted">PROJECT SHOWCASE / 05 — 05</text>
+  <text x="40" y="112" class="heading">PhantomFill</text>
+  <text x="40" y="139" class="sub">CSE 498R // THESIS // INSTANCE-AWARE OBJECT REMOVAL</text>
+  <rect x="40" y="155" width="65" height="2" fill="#3E8CFF"/>
+
+  <text x="40" y="196" class="body">Co-developed a multi-stage person-removal pipeline</text>
+  <text x="40" y="221" class="body">for crowded scenes, combining instance-aware detection,</text>
+  <text x="40" y="246" class="body">segmentation and image inpainting to reconstruct regions</text>
+  <text x="40" y="271" class="body">after object removal. Evaluated with PSNR, SSIM, LPIPS</text>
+  <text x="40" y="296" class="body">and a residual-aware re-detection metric.</text>
+
+  <text x="40" y="352" class="muted">TECH STACK</text>
+  <g transform="translate(40 370)">
+    <rect class="tagbox" width="83" height="27" rx="5"/>
+    <text x="41.5" y="18" text-anchor="middle" class="tag">PYTORCH</text>
+    <rect class="tagbox" x="92" width="78" height="27" rx="5"/>
+    <text x="131" y="18" text-anchor="middle" class="tag">YOLOv8</text>
+    <rect class="tagbox" x="179" width="65" height="27" rx="5"/>
+    <text x="211.5" y="18" text-anchor="middle" class="tag">LAMA</text>
+    <rect class="tagbox" x="253" width="124" height="27" rx="5"/>
+    <text x="315" y="18" text-anchor="middle" class="tag">STABLE DIFFUSION 2</text>
+    <rect class="tagbox" x="386" width="76" height="27" rx="5"/>
+    <text x="424" y="18" text-anchor="middle" class="tag">OPENCV</text>
   </g>
-  <!-- Before / removal / reconstruction visual -->
-  <g transform="translate(407 77)">
-    <text x="72" y="0" text-anchor="middle" class="visual-label">INSTANCE-AWARE INPAINTING</text>
-    <g transform="translate(0 15)">
-      <rect width="43" height="72" rx="5" fill="#152D4A" stroke="#416A9E"/>
-      <path d="M4 65L12 45L21 53L29 35L39 58" fill="none" stroke="#5486B8" stroke-width="2"/>
-      <circle cx="21" cy="21" r="7" fill="#B9C9DB"/>
-      <path d="M14 31Q21 26 28 31L31 51H11Z" fill="#D18C62"/>
-      <text x="21" y="84" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">INPUT</text>
+  <text x="40" y="447" class="sub">THESIS REPOSITORY · RESEARCH PIPELINE ↗</text>
+
+  <!-- Visual: object removal pipeline -->
+  <g transform="translate(700 100)">
+    <rect class="visual" width="420" height="290" rx="12"/>
+    <text x="22" y="30" class="sub">INSTANCE-AWARE RECONSTRUCTION</text>
+    <path d="M20 45H400" stroke="#24446F"/>
+    <g transform="translate(18 82)">
+      <rect width="104" height="113" rx="7" fill="#17304C" stroke="#416B9C"/>
+      <path d="M8 100L24 70L46 83L63 55L95 92" fill="none" stroke="#6791B9" stroke-width="2"/>
+      <circle cx="52" cy="30" r="12" fill="#B7C9DB"/>
+      <path d="M39 45Q52 37 65 45L70 83H34Z" fill="#D28C62"/>
+      <text x="52" y="132" text-anchor="middle" class="muted">INPUT</text>
     </g>
-    <path d="M47 50H57" stroke="#67C9F4" stroke-width="1.5"/>
-    <path d="M53 46L58 50L53 54" fill="none" stroke="#67C9F4" stroke-width="1.5"/>
-    <g transform="translate(61 15)">
-      <rect width="43" height="72" rx="5" fill="#152D4A" stroke="#416A9E"/>
-      <path d="M4 65L12 45L21 53L29 35L39 58" fill="none" stroke="#5486B8" stroke-width="2"/>
-      <circle cx="21" cy="21" r="9" fill="#F0A54D" opacity=".2"/>
-      <path d="M10 10L32 32 M32 10L10 32" stroke="#F0A54D" stroke-width="1.3" stroke-dasharray="3 2"/>
-      <text x="21" y="84" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">MASK</text>
+    <path d="M128 137H143 M137 131L144 137L137 143" class="line"/>
+    <g transform="translate(150 82)">
+      <rect width="104" height="113" rx="7" fill="#17304C" stroke="#416B9C"/>
+      <path d="M8 100L24 70L46 83L63 55L95 92" fill="none" stroke="#6791B9" stroke-width="2"/>
+      <path d="M40 16L65 16L77 43L70 83H34L27 43Z" fill="#E9A44C" opacity=".4" stroke="#E9A44C" stroke-dasharray="4 3"/>
+      <path d="M38 19L66 70 M66 19L38 70" stroke="#E9A44C" stroke-width="1.5"/>
+      <text x="52" y="132" text-anchor="middle" class="muted">DETECTION</text>
     </g>
-    <path d="M108 50H118" stroke="#67C9F4" stroke-width="1.5"/>
-    <path d="M114 46L119 50L114 54" fill="none" stroke="#67C9F4" stroke-width="1.5"/>
-    <g transform="translate(122 15)">
-      <rect width="43" height="72" rx="5" fill="#152D4A" stroke="#416A9E"/>
-      <path d="M4 65L12 45L21 53L29 35L39 58" fill="none" stroke="#5486B8" stroke-width="2"/>
-      <path d="M7 26Q21 18 36 26" fill="none" stroke="#59D6B1" stroke-width="2" class="pulse"/>
-      <path d="M7 34Q21 28 36 34" fill="none" stroke="#59D6B1" stroke-width="1.4" opacity=".6"/>
-      <text x="21" y="84" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">FILL</text>
+    <path d="M260 137H275 M269 131L276 137L269 143" class="line"/>
+    <g transform="translate(282 82)">
+      <rect width="104" height="113" rx="7" fill="#17304C" stroke="#416B9C"/>
+      <path d="M8 100L24 70L46 83L63 55L95 92" fill="none" stroke="#6791B9" stroke-width="2"/>
+      <path d="M8 45Q52 25 96 45" fill="none" stroke="#59D6B1" stroke-width="2"/>
+      <path d="M8 53Q52 33 96 53" fill="none" stroke="#59D6B1" stroke-width="1.2" opacity=".7"/>
+      <text x="52" y="132" text-anchor="middle" class="muted">RECONSTRUCT</text>
     </g>
-    <text x="82" y="115" text-anchor="middle" fill="#77E0BC" font-size="7.5" font-family="monospace">DETECT → REMOVE → RECONSTRUCT</text>
+    <rect x="18" y="247" width="368" height="25" rx="5" fill="#10294A" stroke="#315783"/>
+    <text x="202" y="264" text-anchor="middle" fill="#9FC3EE" font-size="9" font-family="monospace">DETECT → REMOVE → INPAINT → RE-EVALUATE</text>
   </g>
-</g>
 </a>
 
 </svg>
