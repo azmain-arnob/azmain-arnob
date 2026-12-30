@@ -198,8 +198,7 @@
   <text class="role" x="470" y="206" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="13.5" letter-spacing="2.2"
         fill="#8FB6F0">SOFTWARE ENGINEER // PYTHON BACKEND &amp; APPLIED AI</text>
 
-  <g class="row r0"><text x="470" y="250" class="lbl">LOCATION</text><text x="600" y="250" class="val">DHAKA, BANGLADESH</text></g><g class="row r1"><text x="470" y="281" class="lbl">EDUCATION</text><text x="600" y="281" class="val">BSc CSE / NORTH SOUTH UNIVERSITY / 2026</text></g><g class="row r2"><text x="470" y="312" class="lbl">STACK</text><text x="600" y="312" class="val">PYTHON / FLASK / MONGODB / PYTORCH</text></g><g class="row r3"><text x="470" y="343" class="lbl">STATUS</text><text x="600" y="343" class="val">OPEN TO ENTRY-LEVEL ROLES</text></g>
-
+  <g class="row r0"><text x="470" y="250" class="lbl">LOCATION</text><text x="600" y="250" class="val">DHAKA, BANGLADESH</text></g><g class="row r1"><text x="470" y="281" class="lbl">EDUCATION</text><text x="600" y="281" class="val">BSc CSE / NORTH SOUTH UNIVERSITY / SEP 2026</text></g><g class="row r2"><text x="470" y="312" class="lbl">STACK</text><text x="600" y="312" class="val">PYTHON / FLASK / NODE.JS / MONGODB</text></g><g class="row r3"><text x="470" y="343" class="lbl">STATUS</text><text x="600" y="343" class="val">RESEARCH ASSISTANT / OPEN TO ENTRY-LEVEL ROLES</text></g>
   <!-- progress -->
   <rect x="470" y="386" width="560" height="3" fill="#16233F"/>
   <rect class="barfill" x="470" y="386" width="560" height="3" fill="url(#barfill)"/>
