@@ -1,29 +1,18 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58" role="img" aria-label="Computer Science graduate from North South University, Research Assistant, Python-focused software developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58" role="img" aria-label="COMPUTER SCIENCE GRADUATE, RESEARCH ASSISTANT, PYTHON-FOCUSED SOFTWARE DEVELOPER">
 
 <defs>
-  <!-- Futuristic background -->
   <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#07152D"/>
+    <stop offset="0" stop-color="#07172D"/>
     <stop offset="0.5" stop-color="#081126"/>
     <stop offset="1" stop-color="#030914"/>
   </linearGradient>
 
-  <!-- Neon badge -->
   <linearGradient id="tag" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#54C8FF"/>
-    <stop offset="0.5" stop-color="#258BFF"/>
     <stop offset="1" stop-color="#1552C5"/>
   </linearGradient>
 
-  <!-- Accent line -->
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#00D9FF" stop-opacity="0"/>
-    <stop offset="0.5" stop-color="#00C8FF"/>
-    <stop offset="1" stop-color="#387BFF" stop-opacity="0"/>
-  </linearGradient>
-
-  <!-- Scrolling fade -->
   <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#fff" stop-opacity="0"/>
     <stop offset="0.035" stop-color="#fff" stop-opacity="1"/>
@@ -35,20 +24,9 @@
     <rect x="152" y="0" width="1048" height="58" fill="url(#fade)"/>
   </mask>
 
-  <!-- Subtle tech grid -->
   <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-    <path d="M28 0H0V28" fill="none" stroke="#1B4B78" stroke-width="0.6" opacity="0.32"/>
-    <circle cx="0" cy="0" r="1" fill="#35BFFF" opacity="0.35"/>
+    <path d="M28 0H0V28" fill="none" stroke="#1B4B78" stroke-width="0.6" opacity="0.3"/>
   </pattern>
-
-  <!-- Neon glow -->
-  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-    <feGaussianBlur stdDeviation="2.2" result="blur"/>
-    <feMerge>
-      <feMergeNode in="blur"/>
-      <feMergeNode in="SourceGraphic"/>
-    </feMerge>
-  </filter>
 
   <style>
     .roll {
@@ -56,119 +34,105 @@
     }
 
     @keyframes roll {
-      from { transform: translateX(0) }
-      to { transform: translateX(-5403px) }
+      from { transform: translateX(0); }
+      to { transform: translateX(-5403px); }
     }
 
     .dot {
-      animation: pulse 1.5s ease-in-out infinite;
+      animation: pulse 1.6s ease-in-out infinite;
     }
 
     @keyframes pulse {
-      0%,100% { opacity:1 }
-      50% { opacity:0.3 }
+      0%,100% { opacity: 1; }
+      50% { opacity: 0.3; }
     }
 
     .t {
       font-family: "Arial", "DejaVu Sans", sans-serif;
-      font-size: 20px;
-      font-weight: 800;
+      font-size: 18px;
+      font-weight: 700;
       fill: #EAF5FF;
       letter-spacing: 0.35px;
-      paint-order: stroke;
-      stroke: #8BCBFF;
-      stroke-width: 0.12px;
-      stroke-opacity: 0.2;
     }
 
     .separator {
       fill: #36CFFF;
-      filter: url(#glow);
     }
   </style>
 </defs>
 
-<!-- Main background -->
+<!-- BACKGROUND -->
 <rect width="1200" height="58" rx="8" fill="url(#tbg)"/>
-<rect width="1200" height="58" rx="8" fill="url(#grid)" opacity="0.65"/>
-
-<!-- Border -->
+<rect width="1200" height="58" rx="8" fill="url(#grid)"/>
 <rect x="0.5" y="0.5" width="1199" height="57" rx="8"
-      fill="none" stroke="#24527E" stroke-width="1"/>
+      fill="none" stroke="#24527E"/>
 
-<!-- Top and bottom neon accents -->
-<rect x="153" y="0" width="1047" height="1" fill="url(#accent)" opacity="0.9"/>
-<rect x="153" y="57" width="1047" height="1" fill="url(#accent)" opacity="0.65"/>
-
-<!-- Scrolling information -->
+<!-- SCROLLING TEXT -->
 <g mask="url(#soften)">
   <g class="roll">
 
-    <text class="t" x="168" y="37">
-      Computer Science &amp; Engineering graduate, North South University, September 2026
+    <text class="t" x="168" y="37"
+          textLength="5403" lengthAdjust="spacingAndGlyphs">
+      COMPUTER SCIENCE &amp; ENGINEERING GRADUATE, NORTH SOUTH UNIVERSITY, SEPTEMBER 2026
       <tspan class="separator"> ◆ </tspan>
-      Research Assistant at North South University, October 2026–Present
+      RESEARCH ASSISTANT AT NORTH SOUTH UNIVERSITY, OCTOBER 2026–PRESENT
       <tspan class="separator"> ◆ </tspan>
-      Python-focused software development, backend systems, databases and REST APIs
+      PYTHON-FOCUSED SOFTWARE DEVELOPMENT, BACKEND SYSTEMS, DATABASES AND REST APIS
       <tspan class="separator"> ◆ </tspan>
-      Real-time applications with Electron, Node.js, Express, Socket.IO and WebRTC
+      REAL-TIME APPLICATIONS WITH ELECTRON, NODE.JS, EXPRESS, SOCKET.IO AND WEBRTC
       <tspan class="separator"> ◆ </tspan>
-      Applied AI, RAG systems, computer vision and medical image analysis
+      APPLIED AI, RAG SYSTEMS, COMPUTER VISION AND MEDICAL IMAGE ANALYSIS
       <tspan class="separator"> ◆ </tspan>
-      LabDesk — Best Innovative Idea Award, NSU CSE Capstone Showcase 2026
+      LABDESK — BEST INNOVATIVE IDEA AWARD, NSU CSE CAPSTONE SHOWCASE 2026
       <tspan class="separator"> ◆ </tspan>
-      Bengali, English and Hindi
+      BENGALI, ENGLISH AND HINDI
       <tspan class="separator"> ◆ </tspan>
-      Open to entry-level software engineering opportunities
+      OPEN TO ENTRY-LEVEL SOFTWARE ENGINEERING OPPORTUNITIES
       <tspan class="separator"> ◆ </tspan>
     </text>
 
-    <text class="t" x="5571" y="37">
-      Computer Science &amp; Engineering graduate, North South University, September 2026
+    <text class="t" x="5571" y="37"
+          textLength="5403" lengthAdjust="spacingAndGlyphs">
+      COMPUTER SCIENCE &amp; ENGINEERING GRADUATE, NORTH SOUTH UNIVERSITY, SEPTEMBER 2026
       <tspan class="separator"> ◆ </tspan>
-      Research Assistant at North South University, October 2026–Present
+      RESEARCH ASSISTANT AT NORTH SOUTH UNIVERSITY, OCTOBER 2026–PRESENT
       <tspan class="separator"> ◆ </tspan>
-      Python-focused software development, backend systems, databases and REST APIs
+      PYTHON-FOCUSED SOFTWARE DEVELOPMENT, BACKEND SYSTEMS, DATABASES AND REST APIS
       <tspan class="separator"> ◆ </tspan>
-      Real-time applications with Electron, Node.js, Express, Socket.IO and WebRTC
+      REAL-TIME APPLICATIONS WITH ELECTRON, NODE.JS, EXPRESS, SOCKET.IO AND WEBRTC
       <tspan class="separator"> ◆ </tspan>
-      Applied AI, RAG systems, computer vision and medical image analysis
+      APPLIED AI, RAG SYSTEMS, COMPUTER VISION AND MEDICAL IMAGE ANALYSIS
       <tspan class="separator"> ◆ </tspan>
-      LabDesk — Best Innovative Idea Award, NSU CSE Capstone Showcase 2026
+      LABDESK — BEST INNOVATIVE IDEA AWARD, NSU CSE CAPSTONE SHOWCASE 2026
       <tspan class="separator"> ◆ </tspan>
-      Bengali, English and Hindi
+      BENGALI, ENGLISH AND HINDI
       <tspan class="separator"> ◆ </tspan>
-      Open to entry-level software engineering opportunities
+      OPEN TO ENTRY-LEVEL SOFTWARE ENGINEERING OPPORTUNITIES
       <tspan class="separator"> ◆ </tspan>
     </text>
 
   </g>
 </g>
 
-<!-- Fixed ON AIR panel -->
-<rect x="0" y="0" width="152" height="58" fill="#040C19"/>
-<rect x="0" y="0" width="152" height="58" fill="url(#grid)" opacity="0.4"/>
+<!-- FIXED ON AIR PANEL -->
+<rect width="152" height="58" fill="#040C19"/>
+<rect width="152" height="58" fill="url(#grid)"/>
 
 <rect x="13" y="13" width="126" height="32" rx="7"
       fill="url(#tag)" stroke="#77D7FF" stroke-width="0.8"/>
 
-<rect x="13" y="13" width="126" height="32" rx="7"
-      fill="none" stroke="#B2E9FF" stroke-opacity="0.25"/>
-
 <circle class="dot" cx="30" cy="29" r="5"
-        fill="#07172C" stroke="#B5F5FF" stroke-width="1" filter="url(#glow)"/>
+        fill="#07172C" stroke="#B5F5FF" stroke-width="1"/>
 
 <circle cx="30" cy="29" r="2.1" fill="#B5FFFF"/>
 
 <text x="43" y="35"
       font-family="Arial, DejaVu Sans, sans-serif"
       font-size="14"
-      font-weight="800"
+      font-weight="700"
       letter-spacing="1.5"
       fill="#03152E">ON AIR</text>
 
-<!-- Separator -->
-<rect x="151" y="0" width="1.5" height="58" fill="#39BFFF" opacity="0.7"/>
-<rect x="150" y="0" width="1" height="58" fill="#B5E9FF" opacity="0.2"/>
+<rect x="151" y="0" width="1" height="58" fill="#39BFFF"/>
 
 </svg>
