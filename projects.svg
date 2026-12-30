@@ -1,113 +1,309 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1194" height="490" viewBox="0 0 1194 490" role="img" aria-label="Four projects: LabDesk, HAMS, Travelmate BD, VisionGuard" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0NWQ0MzliYy02NDU4LTRhNWYtODIxYi0xNTQ1NjM3ZjZiZmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaM/B8x2+v1v4zlP6wbOCSAgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNzdhYmZmMi1kZDYwLTQxZjAtOGZlMC02MmJmNjA0NDQwMzZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo6nASAiL6okCaKNhv3OvXSQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggYkK4l43TxxBZwIQ/m/lnRBSfC91k7jtt4Am9LGeAskmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFrYP/qTTMIQHNicAirvJ5gAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCAJVTNCIz/w0LXcLHS5z6gLg69bdDeZ4iUCQwT2PooGB2RuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBjpZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ1ZDQzOWJjLTY0NTgtNGE1Zi04MjFiLTE1NDU2MzdmNmJmZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY2NjllYmVkLTBiZjMtNDdmMy1hM2UyLTI0YWM4OTA1ZWY5OXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBiQriXjdPHEFnAhD+b+WdEFJ8L3WTuO23gCb0sZ4CySaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggSXZNz9f5qWB4eob1faZhyFwn05oWWt1fePcKXsDbgZmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvOlO3Umq4WwESoc4g8vDG9NxAi544/7AlFlg8sCiolV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHxyL0LhWAl1O5g4gdJPi0U1AkmSDSJeO+InTMW9kmD9+zY9GHyewOe6NezdNbD1qkm6NNxkAdCgifVQDeyuIsk=</c2pa:manifest></metadata>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1194" height="742" viewBox="0 0 1194 742" role="img" aria-label="Five software and research projects: HAMS, LabDesk, Travelmate BD, VisionGuard and PhantomFill">
 <defs>
-  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#071329"/>
+    <stop offset="1" stop-color="#030813"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0D1C38"/>
+    <stop offset="1" stop-color="#071226"/>
+  </linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#7FE3FF" stop-opacity="0"/>
-    <stop offset="0.5" stop-color="#7FE3FF" stop-opacity="0.075"/>
+    <stop offset=".5" stop-color="#7FE3FF" stop-opacity=".13"/>
     <stop offset="1" stop-color="#7FE3FF" stop-opacity="0"/>
   </linearGradient>
-  <pattern id="pgrid" width="30" height="30" patternUnits="userSpaceOnUse">
-    <path d="M30 0H0V30" fill="none" stroke="#3E8CFF" stroke-opacity="0.07" stroke-width="0.6"/>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M30 0H0V30" fill="none" stroke="#3E8CFF" stroke-opacity=".07" stroke-width=".6"/>
   </pattern>
-<style>
-  .body { font: 400 12.6px ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace; fill:#9FB6D8; letter-spacing:0.1px }
-  .card { transform-box: fill-box; }
-  .c0 { animation: in0 14s ease-out infinite }
-  .c1 { animation: in1 14s ease-out infinite }
-  .c2 { animation: in2 14s ease-out infinite }
-  .c3 { animation: in3 14s ease-out infinite }
-  @keyframes in0 { 0%,1% {opacity:0; transform:translateY(10px)} 7%,100% {opacity:1; transform:translateY(0)} }
-  @keyframes in1 { 0%,4% {opacity:0; transform:translateY(10px)} 10%,100% {opacity:1; transform:translateY(0)} }
-  @keyframes in2 { 0%,7% {opacity:0; transform:translateY(10px)} 13%,100% {opacity:1; transform:translateY(0)} }
-  @keyframes in3 { 0%,10% {opacity:0; transform:translateY(10px)} 16%,100% {opacity:1; transform:translateY(0)} }
-  .edge { animation-duration: 14s; animation-timing-function: ease-in-out; animation-iteration-count: infinite }
-  .e0 { animation-name: draw0 } .e1 { animation-name: draw1 }
-  .e2 { animation-name: draw2 } .e3 { animation-name: draw3 }
-  @keyframes draw0 { 0%,1% {stroke-dashoffset:1608; opacity:1} 16% {stroke-dashoffset:0; opacity:1} 34%,100% {stroke-dashoffset:0; opacity:0.16} }
-  @keyframes draw1 { 0%,4% {stroke-dashoffset:1608; opacity:1} 19% {stroke-dashoffset:0; opacity:1} 37%,100% {stroke-dashoffset:0; opacity:0.16} }
-  @keyframes draw2 { 0%,7% {stroke-dashoffset:1608; opacity:1} 22% {stroke-dashoffset:0; opacity:1} 40%,100% {stroke-dashoffset:0; opacity:0.16} }
-  @keyframes draw3 { 0%,10% {stroke-dashoffset:1608; opacity:1} 25% {stroke-dashoffset:0; opacity:1} 43%,100% {stroke-dashoffset:0; opacity:0.16} }
-  .sweep { transform-box: fill-box; animation-duration: 14s; animation-timing-function: linear; animation-iteration-count: infinite }
-  .s0 { animation-name: sw0 } .s1 { animation-name: sw1 }
-  .s2 { animation-name: sw2 } .s3 { animation-name: sw3 }
-  @keyframes sw0 { 0%,40% {transform:translateX(-100%)} 62%,100% {transform:translateX(100%)} }
-  @keyframes sw1 { 0%,44% {transform:translateX(-100%)} 66%,100% {transform:translateX(100%)} }
-  @keyframes sw2 { 0%,48% {transform:translateX(-100%)} 70%,100% {transform:translateX(100%)} }
-  @keyframes sw3 { 0%,52% {transform:translateX(-100%)} 74%,100% {transform:translateX(100%)} }
-</style>
+  <style>
+    .project { cursor:pointer; }
+    .panel { fill:url(#panel); stroke:#1B2C4E; stroke-width:1; transition:stroke .25s ease; }
+    .project:hover .panel { stroke:#7FE3FF; }
+    .heading { font:700 21px 'Segoe UI',Arial,sans-serif; fill:#EAF2FF; }
+    .eyebrow { font:600 9.5px ui-monospace,monospace; fill:#5A9BEF; letter-spacing:1.35px; }
+    .body { font:400 11.2px ui-monospace,monospace; fill:#A9BDDA; }
+    .tag { font:600 9.5px ui-monospace,monospace; fill:#A9CBF5; letter-spacing:.3px; }
+    .number { font:600 25px ui-monospace,monospace; fill:#20385E; }
+    .visual-label { font:600 8px ui-monospace,monospace; fill:#83B8F5; letter-spacing:1px; }
+    .card { opacity:0; animation:appear .8s ease-out forwards; }
+    .n1 { animation-delay:.1s; }
+    .n2 { animation-delay:.25s; }
+    .n3 { animation-delay:.4s; }
+    .n4 { animation-delay:.55s; }
+    .n5 { animation-delay:.7s; }
+    @keyframes appear {
+      from { opacity:0; transform:translateY(12px); }
+      to { opacity:1; transform:translateY(0); }
+    }
+    .scan { animation:scan 4s linear infinite; }
+    @keyframes scan {
+      0% { transform:translateY(0); opacity:0; }
+      15% { opacity:.8; }
+      85% { opacity:.8; }
+      100% { transform:translateY(90px); opacity:0; }
+    }
+    .pulse { animation:pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity:.35; } }
+    .draw { stroke-dasharray:400; stroke-dashoffset:400; animation:draw 2.2s ease-out forwards; }
+    @keyframes draw { to { stroke-dashoffset:0; } }
+  </style>
 </defs>
-<rect width="1194" height="490" fill="#050A16"/>
-<rect width="1194" height="490" fill="url(#pgrid)"/>
 
-  <g class="card c0">
-    <rect x="6" y="6" width="578" height="226" rx="12" fill="#08122A" fill-opacity="0.92" stroke="#1B2C4E"/>
-    <rect class="edge e0" x="6" y="6" width="578" height="226" rx="12" fill="none"
-          stroke="#3E8CFF" stroke-opacity="0.85" stroke-width="1.4"
-          stroke-dasharray="1608" stroke-dashoffset="1608"/>
-    <path d="M18 40V18h22" fill="none" stroke="#7FE3FF" stroke-opacity="0.55" stroke-width="1.3"/>
-    <path d="M572 198V220h-22" fill="none" stroke="#7FE3FF" stroke-opacity="0.55" stroke-width="1.3"/>
-    <text x="558" y="50" text-anchor="end" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="26"
-          font-weight="600" fill="#16294B">01</text>
-    <text x="32" y="52" font-family="Segoe UI,Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" font-weight="700"
-          letter-spacing="-0.2" fill="#EAF2FF">LabDesk</text>
-    <text x="32" y="74" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="1.7"
-          fill="#4E8BE0">CSE 499 // SENIOR DESIGN CAPSTONE</text>
-    <rect x="32" y="86" width="60" height="1" fill="#3E8CFF" fill-opacity="0.5"/>
-    <text x="32" y="114" class="body">LAN classroom and lab management for Windows. An Electron client</text><text x="32" y="133" class="body">paired with an embedded Express and Socket.IO server, screens</text><text x="32" y="152" class="body">streamed peer-to-peer over WebRTC, and an exam-lockdown mode that</text><text x="32" y="171" class="body">restores a safe state every time.</text>
-    <g><rect x="32.0" y="190" width="77.2" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="70.6" y="204" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">Electron</text></g><g><rect x="116.2" y="190" width="84.1" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="158.2" y="204" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">Socket.IO</text></g><g><rect x="207.3" y="190" width="63.4" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="239.0" y="204" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">WebRTC</text></g><g><rect x="277.7" y="190" width="70.3" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="312.9" y="204" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">Express</text></g><g><rect x="355.0" y="190" width="63.4" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="386.7" y="204" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">SQLite</text></g>
-    <rect class="sweep s0" x="6" y="6" width="578" height="226" rx="12" fill="url(#sheen)"/>
+<rect width="1194" height="742" fill="url(#bg)"/>
+<rect width="1194" height="742" fill="url(#grid)"/>
+
+<!-- 01 HAMS -->
+<a href="https://github.com/azmain-arnob/HAMS" target="_blank">
+<g class="project card n1" transform="translate(6 6)">
+  <rect class="panel" width="578" height="226" rx="12"/>
+  <path d="M12 35V12H35 M543 214H566V191" fill="none" stroke="#7FE3FF" stroke-opacity=".55" stroke-width="1.3"/>
+  <text x="552" y="43" text-anchor="end" class="number">01</text>
+  <text x="26" y="42" class="heading">HAMS</text>
+  <text x="26" y="62" class="eyebrow">HOSPITAL APPOINTMENT MANAGEMENT SYSTEM</text>
+  <rect x="26" y="73" width="58" height="1" fill="#3E8CFF" opacity=".6"/>
+  <text x="26" y="100" class="body">Role-based workflows for patients, doctors and admins.</text>
+  <text x="26" y="118" class="body">bcrypt hashing and session-based access control;</text>
+  <text x="26" y="136" class="body">server-side booking validation, four-stage appointment</text>
+  <text x="26" y="154" class="body">lifecycle, prescriptions and MongoDB admin analytics.</text>
+  <g transform="translate(26 181)">
+    <rect width="48" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="24" y="14" text-anchor="middle" class="tag">FLASK</text>
+    <rect x="55" width="76" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="93" y="14" text-anchor="middle" class="tag">MONGODB</text>
+    <rect x="138" width="68" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="172" y="14" text-anchor="middle" class="tag">TAILWIND</text>
+    <rect x="213" width="56" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="241" y="14" text-anchor="middle" class="tag">BCRYPT</text>
   </g>
-  <g class="card c1">
-    <rect x="610" y="6" width="578" height="226" rx="12" fill="#08122A" fill-opacity="0.92" stroke="#1B2C4E"/>
-    <rect class="edge e1" x="610" y="6" width="578" height="226" rx="12" fill="none"
-          stroke="#3E8CFF" stroke-opacity="0.85" stroke-width="1.4"
-          stroke-dasharray="1608" stroke-dashoffset="1608"/>
-    <path d="M622 40V18h22" fill="none" stroke="#7FE3FF" stroke-opacity="0.55" stroke-width="1.3"/>
-    <path d="M1176 198V220h-22" fill="none" stroke="#7FE3FF" stroke-opacity="0.55" stroke-width="1.3"/>
-    <text x="1162" y="50" text-anchor="end" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="26"
-          font-weight="600" fill="#16294B">02</text>
-    <text x="636" y="52" font-family="Segoe UI,Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" font-weight="700"
-          letter-spacing="-0.2" fill="#EAF2FF">HAMS</text>
-    <text x="636" y="74" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="1.7"
-          fill="#4E8BE0">CSE 411 // ADVANCED DATABASES</text>
-    <rect x="636" y="86" width="60" height="1" fill="#3E8CFF" fill-opacity="0.5"/>
-    <text x="636" y="114" class="body">Hospital appointment system for patients, doctors and admins.</text><text x="636" y="133" class="body">bcrypt-hashed sessions on every protected route and a booking</text><text x="636" y="152" class="body">engine that rejects double-bookings server-side across the full</text><text x="636" y="171" class="body">appointment lifecycle.</text>
-    <g><rect x="636.0" y="190" width="56.5" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="664.2" y="204" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">Flask</text></g><g><rect x="699.5" y="190" width="70.3" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="734.6" y="204" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">MongoDB</text></g><g><rect x="776.8" y="190" width="77.2" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="815.4" y="204" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">Tailwind</text></g><g><rect x="861.0" y="190" width="63.4" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="892.7" y="204" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">bcrypt</text></g>
-    <rect class="sweep s1" x="610" y="6" width="578" height="226" rx="12" fill="url(#sheen)"/>
+  <!-- Appointment calendar visual -->
+  <g transform="translate(407 76)">
+    <rect width="145" height="119" rx="9" fill="#071329" stroke="#24446F"/>
+    <text x="12" y="16" class="visual-label">APPOINTMENTS</text>
+    <path d="M10 25H135" stroke="#24446F"/>
+    <g fill="#5E9CEB" opacity=".85">
+      <rect x="12" y="34" width="25" height="19" rx="3"/>
+      <rect x="43" y="34" width="25" height="19" rx="3" opacity=".35"/>
+      <rect x="74" y="34" width="25" height="19" rx="3" opacity=".55"/>
+      <rect x="105" y="34" width="25" height="19" rx="3" opacity=".25"/>
+    </g>
+    <g fill="#A9CBF5" font-size="7" text-anchor="middle" font-family="monospace">
+      <text x="24" y="46">MON</text><text x="55" y="46">TUE</text>
+      <text x="86" y="46">WED</text><text x="117" y="46">THU</text>
+    </g>
+    <rect x="12" y="62" width="120" height="15" rx="3" fill="#10294A"/>
+    <circle cx="21" cy="69.5" r="3" fill="#59D6B1"/>
+    <text x="30" y="72" fill="#B6CCE9" font-size="7.5" font-family="monospace">CONFIRMED</text>
+    <rect x="12" y="83" width="120" height="15" rx="3" fill="#10294A"/>
+    <circle cx="21" cy="90.5" r="3" fill="#E9B75D"/>
+    <text x="30" y="93" fill="#B6CCE9" font-size="7.5" font-family="monospace">PENDING</text>
   </g>
-  <g class="card c2">
-    <rect x="6" y="258" width="578" height="226" rx="12" fill="#08122A" fill-opacity="0.92" stroke="#1B2C4E"/>
-    <rect class="edge e2" x="6" y="258" width="578" height="226" rx="12" fill="none"
-          stroke="#3E8CFF" stroke-opacity="0.85" stroke-width="1.4"
-          stroke-dasharray="1608" stroke-dashoffset="1608"/>
-    <path d="M18 292V270h22" fill="none" stroke="#7FE3FF" stroke-opacity="0.55" stroke-width="1.3"/>
-    <path d="M572 450V472h-22" fill="none" stroke="#7FE3FF" stroke-opacity="0.55" stroke-width="1.3"/>
-    <text x="558" y="302" text-anchor="end" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="26"
-          font-weight="600" fill="#16294B">03</text>
-    <text x="32" y="304" font-family="Segoe UI,Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" font-weight="700"
-          letter-spacing="-0.2" fill="#EAF2FF">Travelmate BD</text>
-    <text x="32" y="326" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="1.7"
-          fill="#4E8BE0">CSE 299 // JUNIOR DESIGN, TEAM OF 4</text>
-    <rect x="32" y="338" width="60" height="1" fill="#3E8CFF" fill-opacity="0.5"/>
-    <text x="32" y="366" class="body">Bilingual Bangla and English travel assistant. A locally hosted</text><text x="32" y="385" class="body">LLM answers from uploaded PDF and DOCX files through vector</text><text x="32" y="404" class="body">retrieval on sentence-transformer embeddings, with a budget</text><text x="32" y="423" class="body">estimator and latency monitor alongside.</text>
-    <g><rect x="32.0" y="442" width="63.4" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="63.7" y="456" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">Python</text></g><g><rect x="102.4" y="442" width="77.2" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="141.0" y="456" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">ChromaDB</text></g><g><rect x="186.6" y="442" width="63.4" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="218.3" y="456" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">Gradio</text></g><g><rect x="257.0" y="442" width="42.7" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="278.4" y="456" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">RAG</text></g>
-    <rect class="sweep s2" x="6" y="258" width="578" height="226" rx="12" fill="url(#sheen)"/>
+  <rect class="scan" x="407" y="76" width="145" height="2" fill="#7FE3FF" opacity=".6"/>
+</g>
+</a>
+
+<!-- 02 LabDesk -->
+<a href="https://github.com/intelligentlab-ai/labdesk" target="_blank">
+<g class="project card n2" transform="translate(610 6)">
+  <rect class="panel" width="578" height="226" rx="12"/>
+  <path d="M12 35V12H35 M543 214H566V191" fill="none" stroke="#7FE3FF" stroke-opacity=".55" stroke-width="1.3"/>
+  <text x="552" y="43" text-anchor="end" class="number">02</text>
+  <text x="26" y="42" class="heading">LabDesk</text>
+  <text x="26" y="62" class="eyebrow">CSE 499 // CAPSTONE // BEST INNOVATIVE IDEA</text>
+  <rect x="26" y="73" width="58" height="1" fill="#3E8CFF" opacity=".6"/>
+  <text x="26" y="100" class="body">Open-source Windows suite for LAN lab monitoring,</text>
+  <text x="26" y="118" class="body">remote control and exam lockdown. Co-developed</text>
+  <text x="26" y="136" class="body">frontend and backend; peer-to-peer WebRTC streaming,</text>
+  <text x="26" y="154" class="body">URL allowlists and SYSTEM-level safe-state restore.</text>
+  <g transform="translate(26 181)">
+    <rect width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="32.5" y="14" text-anchor="middle" class="tag">ELECTRON</text>
+    <rect x="72" width="73" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="108.5" y="14" text-anchor="middle" class="tag">SOCKET.IO</text>
+    <rect x="152" width="60" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="182" y="14" text-anchor="middle" class="tag">WEBRTC</text>
+    <rect x="219" width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="251.5" y="14" text-anchor="middle" class="tag">SQLITE</text>
   </g>
-  <g class="card c3">
-    <rect x="610" y="258" width="578" height="226" rx="12" fill="#08122A" fill-opacity="0.92" stroke="#1B2C4E"/>
-    <rect class="edge e3" x="610" y="258" width="578" height="226" rx="12" fill="none"
-          stroke="#3E8CFF" stroke-opacity="0.85" stroke-width="1.4"
-          stroke-dasharray="1608" stroke-dashoffset="1608"/>
-    <path d="M622 292V270h22" fill="none" stroke="#7FE3FF" stroke-opacity="0.55" stroke-width="1.3"/>
-    <path d="M1176 450V472h-22" fill="none" stroke="#7FE3FF" stroke-opacity="0.55" stroke-width="1.3"/>
-    <text x="1162" y="302" text-anchor="end" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="26"
-          font-weight="600" fill="#16294B">04</text>
-    <text x="636" y="304" font-family="Segoe UI,Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" font-weight="700"
-          letter-spacing="-0.2" fill="#EAF2FF">VisionGuard</text>
-    <text x="636" y="326" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="1.7"
-          fill="#4E8BE0">CSE 445 &amp; CSE 465 // DEEP LEARNING</text>
-    <rect x="636" y="338" width="60" height="1" fill="#3E8CFF" fill-opacity="0.5"/>
-    <text x="636" y="366" class="body">Multi-label retinal disease classification across 45 labels on the</text><text x="636" y="385" class="body">RFMiD fundus dataset under severe class imbalance. Fine-tuned</text><text x="636" y="404" class="body">ResNet-50 beat the from-scratch CNN by roughly five times on</text><text x="636" y="423" class="body">macro-F1, with Grad-CAM on top.</text>
-    <g><rect x="636.0" y="442" width="70.3" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="671.1" y="456" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">PyTorch</text></g><g><rect x="713.3" y="442" width="91.0" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="758.8" y="456" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">TensorFlow</text></g><g><rect x="811.3" y="442" width="84.1" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="853.3" y="456" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">ResNet-50</text></g><g><rect x="902.4" y="442" width="77.2" height="21" rx="5" fill="#0E1E3C" stroke="#22406E"/><text x="941.0" y="456" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="10.5" letter-spacing="0.6" fill="#9EC2F0">Grad-CAM</text></g>
-    <rect class="sweep s3" x="610" y="258" width="578" height="226" rx="12" fill="url(#sheen)"/>
+  <!-- Connected classroom screens -->
+  <g transform="translate(407 77)">
+    <text x="72" y="0" text-anchor="middle" class="visual-label">CLASSROOM NETWORK</text>
+    <path d="M72 22V44 M72 44L25 64 M72 44L72 64 M72 44L119 64" stroke="#4B91E8" stroke-width="1.4" fill="none" class="draw"/>
+    <rect x="47" y="10" width="50" height="28" rx="4" fill="#10294A" stroke="#5E9CEB"/>
+    <rect x="52" y="15" width="40" height="16" rx="2" fill="#183C68"/>
+    <circle cx="72" cy="23" r="3" fill="#7FE3FF" class="pulse"/>
+    <g fill="#10294A" stroke="#5E9CEB">
+      <rect x="3" y="63" width="43" height="31" rx="4"/>
+      <rect x="51" y="63" width="43" height="31" rx="4"/>
+      <rect x="99" y="63" width="43" height="31" rx="4"/>
+    </g>
+    <g fill="#244E7D">
+      <rect x="8" y="68" width="33" height="19" rx="2"/>
+      <rect x="56" y="68" width="33" height="19" rx="2"/>
+      <rect x="104" y="68" width="33" height="19" rx="2"/>
+    </g>
+    <g fill="#59D6B1">
+      <circle cx="12" cy="99" r="2.5"/><circle cx="60" cy="99" r="2.5"/><circle cx="108" cy="99" r="2.5"/>
+    </g>
+    <text x="72" y="114" text-anchor="middle" fill="#82B6F0" font-size="7.5" font-family="monospace">LIVE PEER CONNECTIONS</text>
   </g>
+</g>
+</a>
+
+<!-- 03 Travelmate BD -->
+<a href="https://github.com/azmain-arnob/Regional-Travelmate-Chatbot" target="_blank">
+<g class="project card n3" transform="translate(6 258)">
+  <rect class="panel" width="578" height="226" rx="12"/>
+  <path d="M12 35V12H35 M543 214H566V191" fill="none" stroke="#7FE3FF" stroke-opacity=".55" stroke-width="1.3"/>
+  <text x="552" y="43" text-anchor="end" class="number">03</text>
+  <text x="26" y="42" class="heading">Travelmate BD</text>
+  <text x="26" y="62" class="eyebrow">CSE 299 // RAG TOURISM ASSISTANT</text>
+  <rect x="26" y="73" width="58" height="1" fill="#3E8CFF" opacity=".6"/>
+  <text x="26" y="100" class="body">PDF/DOCX Q&amp;A using MiniLM embeddings and</text>
+  <text x="26" y="118" class="body">ChromaDB top-3 retrieval, with DeepSeek answering</text>
+  <text x="26" y="136" class="body">from retrieved context. Gradio tabs add a tour-budget</text>
+  <text x="26" y="154" class="body">calculator and psutil RAM/CPU monitoring.</text>
+  <g transform="translate(26 181)">
+    <rect width="55" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="27.5" y="14" text-anchor="middle" class="tag">PYTHON</text>
+    <rect x="62" width="77" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="100.5" y="14" text-anchor="middle" class="tag">LANGCHAIN</text>
+    <rect x="146" width="73" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="182.5" y="14" text-anchor="middle" class="tag">CHROMADB</text>
+    <rect x="226" width="57" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="254.5" y="14" text-anchor="middle" class="tag">GRADIO</text>
+  </g>
+  <!-- Retrieval and chat visual -->
+  <g transform="translate(407 77)">
+    <text x="72" y="0" text-anchor="middle" class="visual-label">RETRIEVAL → ANSWER</text>
+    <g>
+      <rect x="2" y="14" width="40" height="35" rx="4" fill="#10294A" stroke="#4E8BE0"/>
+      <path d="M10 23H33 M10 29H30 M10 35H33" stroke="#83B8F5" stroke-width="1.2"/>
+      <text x="22" y="59" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">PDF / DOCX</text>
+    </g>
+    <path d="M46 32H60" stroke="#67C9F4" stroke-width="1.5"/>
+    <path d="M56 28L61 32L56 36" fill="none" stroke="#67C9F4" stroke-width="1.5"/>
+    <g>
+      <rect x="64" y="14" width="37" height="35" rx="4" fill="#10294A" stroke="#4E8BE0"/>
+      <circle cx="75" cy="25" r="4" fill="#59D6B1"/>
+      <circle cx="90" cy="25" r="4" fill="#5E9CEB"/>
+      <circle cx="82" cy="38" r="4" fill="#E9B75D"/>
+      <text x="82" y="59" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">TOP-3</text>
+    </g>
+    <path d="M105 32H117" stroke="#67C9F4" stroke-width="1.5"/>
+    <path d="M113 28L118 32L113 36" fill="none" stroke="#67C9F4" stroke-width="1.5"/>
+    <g>
+      <rect x="120" y="14" width="24" height="35" rx="4" fill="#10294A" stroke="#4E8BE0"/>
+      <path d="M125 24H139 M125 30H137 M125 36H139" stroke="#83B8F5" stroke-width="1"/>
+      <text x="132" y="59" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">LLM</text>
+    </g>
+    <rect x="3" y="76" width="139" height="24" rx="5" fill="#10294A" stroke="#24446F"/>
+    <circle cx="14" cy="88" r="4" fill="#59D6B1"/>
+    <text x="24" y="91" fill="#B6CCE9" font-size="8" font-family="monospace">GROUNDED RESPONSE</text>
+  </g>
+</g>
+</a>
+
+<!-- 04 VisionGuard -->
+<a href="https://github.com/azmain-arnob/VisionGuard" target="_blank">
+<g class="project card n4" transform="translate(610 258)">
+  <rect class="panel" width="578" height="226" rx="12"/>
+  <path d="M12 35V12H35 M543 214H566V191" fill="none" stroke="#7FE3FF" stroke-opacity=".55" stroke-width="1.3"/>
+  <text x="552" y="43" text-anchor="end" class="number">04</text>
+  <text x="26" y="42" class="heading">VisionGuard</text>
+  <text x="26" y="62" class="eyebrow">RETINAL DISEASE CLASSIFICATION // DEEP LEARNING</text>
+  <rect x="26" y="73" width="58" height="1" fill="#3E8CFF" opacity=".6"/>
+  <text x="26" y="100" class="body">Compared Random Forest, XGBoost, custom CNN and</text>
+  <text x="26" y="118" class="body">fine-tuned ResNet-50 across 45 imbalanced labels.</text>
+  <text x="26" y="136" class="body">Macro-F1: 0.265 vs 0.051; early stopping cut CNN</text>
+  <text x="26" y="154" class="body">training time by ~72%; Grad-CAM and profiling added.</text>
+  <g transform="translate(26 181)">
+    <rect width="66" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="33" y="14" text-anchor="middle" class="tag">PYTORCH</text>
+    <rect x="73" width="79" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="112.5" y="14" text-anchor="middle" class="tag">TENSORFLOW</text>
+    <rect x="159" width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="191.5" y="14" text-anchor="middle" class="tag">SKLEARN</text>
+    <rect x="231" width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="263.5" y="14" text-anchor="middle" class="tag">XGBOOST</text>
+  </g>
+  <!-- Retinal scan / Grad-CAM visual -->
+  <g transform="translate(407 77)">
+    <text x="72" y="0" text-anchor="middle" class="visual-label">RETINAL AI ANALYSIS</text>
+    <circle cx="72" cy="61" r="48" fill="#101D38" stroke="#4C83CB" stroke-width="1.2"/>
+    <circle cx="72" cy="61" r="38" fill="#351D35" stroke="#B75E70" stroke-opacity=".65"/>
+    <circle cx="72" cy="61" r="24" fill="#7A3548" opacity=".65"/>
+    <circle cx="72" cy="61" r="10" fill="#E2A16D" opacity=".85"/>
+    <g fill="none" stroke="#F0A2A0" stroke-width="1.1" opacity=".8">
+      <path d="M72 61L39 35 M72 61L31 67 M72 61L45 94 M72 61L102 32 M72 61L112 69 M72 61L91 98"/>
+      <path d="M72 61L57 29 M72 61L84 24 M72 61L105 87"/>
+    </g>
+    <circle cx="72" cy="61" r="15" fill="#F6A54B" opacity=".15" class="pulse"/>
+    <circle cx="72" cy="61" r="5" fill="#F6A54B" opacity=".7"/>
+    <path d="M72 10V112 M21 61H123" stroke="#7FE3FF" stroke-opacity=".35" stroke-dasharray="3 4"/>
+    <rect x="108" y="92" width="34" height="13" rx="3" fill="#153A35" stroke="#3E9B7E"/>
+    <text x="125" y="101" text-anchor="middle" fill="#77E0BC" font-size="6.5" font-family="monospace">CAM</text>
+  </g>
+</g>
+</a>
+
+<!-- 05 PhantomFill Thesis -->
+<a href="https://github.com/MDMinhajul-Islam/CSE-498R-Directed-Research" target="_blank">
+<g class="project card n5" transform="translate(308 510)">
+  <rect class="panel" width="578" height="226" rx="12"/>
+  <path d="M12 35V12H35 M543 214H566V191" fill="none" stroke="#7FE3FF" stroke-opacity=".55" stroke-width="1.3"/>
+  <text x="552" y="43" text-anchor="end" class="number">05</text>
+  <text x="26" y="42" class="heading">PhantomFill</text>
+  <text x="26" y="62" class="eyebrow">CSE 498R // THESIS // DIRECTED RESEARCH</text>
+  <rect x="26" y="73" width="58" height="1" fill="#3E8CFF" opacity=".6"/>
+  <text x="26" y="100" class="body">Co-developed a multi-stage, instance-aware person-</text>
+  <text x="26" y="118" class="body">removal pipeline for crowded scenes, combining</text>
+  <text x="26" y="136" class="body">segmentation and image inpainting. Evaluated with</text>
+  <text x="26" y="154" class="body">PSNR, SSIM, LPIPS and residual-aware re-detection.</text>
+  <g transform="translate(26 181)">
+    <rect width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="32.5" y="14" text-anchor="middle" class="tag">PYTORCH</text>
+    <rect x="72" width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="104.5" y="14" text-anchor="middle" class="tag">YOLOV8</text>
+    <rect x="144" width="48" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="168" y="14" text-anchor="middle" class="tag">LAMA</text>
+    <rect x="199" width="87" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="242.5" y="14" text-anchor="middle" class="tag">STABLE DIFFUSION</text>
+    <rect x="293" width="65" height="21" rx="5" fill="#102344" stroke="#284A78"/>
+    <text x="325.5" y="14" text-anchor="middle" class="tag">OPENCV</text>
+  </g>
+  <!-- Before / removal / reconstruction visual -->
+  <g transform="translate(407 77)">
+    <text x="72" y="0" text-anchor="middle" class="visual-label">INSTANCE-AWARE INPAINTING</text>
+    <g transform="translate(0 15)">
+      <rect width="43" height="72" rx="5" fill="#152D4A" stroke="#416A9E"/>
+      <path d="M4 65L12 45L21 53L29 35L39 58" fill="none" stroke="#5486B8" stroke-width="2"/>
+      <circle cx="21" cy="21" r="7" fill="#B9C9DB"/>
+      <path d="M14 31Q21 26 28 31L31 51H11Z" fill="#D18C62"/>
+      <text x="21" y="84" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">INPUT</text>
+    </g>
+    <path d="M47 50H57" stroke="#67C9F4" stroke-width="1.5"/>
+    <path d="M53 46L58 50L53 54" fill="none" stroke="#67C9F4" stroke-width="1.5"/>
+    <g transform="translate(61 15)">
+      <rect width="43" height="72" rx="5" fill="#152D4A" stroke="#416A9E"/>
+      <path d="M4 65L12 45L21 53L29 35L39 58" fill="none" stroke="#5486B8" stroke-width="2"/>
+      <circle cx="21" cy="21" r="9" fill="#F0A54D" opacity=".2"/>
+      <path d="M10 10L32 32 M32 10L10 32" stroke="#F0A54D" stroke-width="1.3" stroke-dasharray="3 2"/>
+      <text x="21" y="84" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">MASK</text>
+    </g>
+    <path d="M108 50H118" stroke="#67C9F4" stroke-width="1.5"/>
+    <path d="M114 46L119 50L114 54" fill="none" stroke="#67C9F4" stroke-width="1.5"/>
+    <g transform="translate(122 15)">
+      <rect width="43" height="72" rx="5" fill="#152D4A" stroke="#416A9E"/>
+      <path d="M4 65L12 45L21 53L29 35L39 58" fill="none" stroke="#5486B8" stroke-width="2"/>
+      <path d="M7 26Q21 18 36 26" fill="none" stroke="#59D6B1" stroke-width="2" class="pulse"/>
+      <path d="M7 34Q21 28 36 34" fill="none" stroke="#59D6B1" stroke-width="1.4" opacity=".6"/>
+      <text x="21" y="84" text-anchor="middle" fill="#8DB6E8" font-size="7" font-family="monospace">FILL</text>
+    </g>
+    <text x="82" y="115" text-anchor="middle" fill="#77E0BC" font-size="7.5" font-family="monospace">DETECT → REMOVE → RECONSTRUCT</text>
+  </g>
+</g>
+</a>
+
 </svg>
