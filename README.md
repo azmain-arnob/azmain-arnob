@@ -6,7 +6,6 @@
   <a href="https://azmain-arnob.github.io"><img src="./badge-portfolio.svg" alt="Portfolio: azmain-arnob.github.io"></a>
   <a href="https://www.linkedin.com/in/azmain-arnob7/"><img src="./badge-linkedin.svg" alt="LinkedIn: azmain-arnob7"></a>
   <a href="mailto:ornobazmain@gmail.com"><img src="./badge-email.svg" alt="Email: ornobazmain@gmail.com"></a>
-  <a href="https://x.com/Azmain_7"><img src="./badge-x.svg" alt="X: @Azmain_7"></a>
 </p>
 
 <h3 align="center">Stack</h3>
