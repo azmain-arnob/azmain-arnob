@@ -1,40 +1,174 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58" role="img" aria-label="Final-year Computer Science &amp; Engineering student at North South University, graduating October 2026" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkOTQ1N2EzYS1mNzM0LTQ0YWQtODkzOC0wMTQwOTQzMWVkZTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPv6xC3y1qHgS1sKd+7Msp0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiNGJlOTVkYy0zYzA1LTRmODUtYjBlZS1hMjI5ZDk4YTA5MTFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoKUNLe9MvmfpLjXmIb4Kk9QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggt5/GJxqlsL6v+JcE/hTRyPoJ1TAhN6peNSeGERYSf22kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaO1qeACVuIvmbAbpq4ohkJkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKuqYf23JYJ/7ENUOeVFfkOvdYLy2/WU6Q6TJAVGrNDfZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQEXZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQ5NDU3YTNhLWY3MzQtNDRhZC04OTM4LTAxNDA5NDMxZWRlMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY4ZDZhN2YxLTljYTMtNGVjMC1iZTQ3LWQ0YjgyNzM3ZTVlMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC3n8YnGqWwvq/4lwT+FNHI+gnVMCE3ql41J4YRFhJ/baJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg54XTLCNjU5uN/n8fga0YIM/pcDVZlet4RWknpKC9Gs+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggOrS7ksuhYaIIEailRGN8RIugQzzBiJyKxIEg/OWzMht0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLIMor+qZUghXJQuEYqY/4Rz+Z9zOeRslxlknbAiQKJ6QtYsdRNqXE1+Juhi6d+uXVleeZAoobgSMpF00a5/2sw=</c2pa:manifest></metadata>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58" role="img" aria-label="Computer Science graduate from North South University, Research Assistant, Python-focused software developer">
+
 <defs>
-  <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#08122A"/><stop offset="1" stop-color="#050A16"/>
+  <!-- Futuristic background -->
+  <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#07152D"/>
+    <stop offset="0.5" stop-color="#081126"/>
+    <stop offset="1" stop-color="#030914"/>
   </linearGradient>
+
+  <!-- Neon badge -->
   <linearGradient id="tag" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#3E8CFF"/><stop offset="1" stop-color="#2361C4"/>
+    <stop offset="0" stop-color="#54C8FF"/>
+    <stop offset="0.5" stop-color="#258BFF"/>
+    <stop offset="1" stop-color="#1552C5"/>
   </linearGradient>
+
+  <!-- Accent line -->
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#00D9FF" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#00C8FF"/>
+    <stop offset="1" stop-color="#387BFF" stop-opacity="0"/>
+  </linearGradient>
+
+  <!-- Scrolling fade -->
   <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#fff" stop-opacity="0"/>
     <stop offset="0.035" stop-color="#fff" stop-opacity="1"/>
     <stop offset="0.965" stop-color="#fff" stop-opacity="1"/>
     <stop offset="1" stop-color="#fff" stop-opacity="0"/>
   </linearGradient>
-  <mask id="soften"><rect x="152" y="0" width="1048" height="58" fill="url(#fade)"/></mask>
-<style>
-  .roll { animation: roll 45.8s linear infinite; }
-  @keyframes roll { from { transform: translateX(0) } to { transform: translateX(-5403px) } }
-  .dot { animation: pulse 1.6s ease-in-out infinite; }
-  @keyframes pulse { 0%,100% { opacity:1 } 50% { opacity:0.25 } }
-  .t { font: 500 15.0px ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace; fill:#C6D9F2; letter-spacing:0.2px; }
-</style>
+
+  <mask id="soften">
+    <rect x="152" y="0" width="1048" height="58" fill="url(#fade)"/>
+  </mask>
+
+  <!-- Subtle tech grid -->
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#1B4B78" stroke-width="0.6" opacity="0.32"/>
+    <circle cx="0" cy="0" r="1" fill="#35BFFF" opacity="0.35"/>
+  </pattern>
+
+  <!-- Neon glow -->
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="2.2" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+
+  <style>
+    .roll {
+      animation: roll 45.8s linear infinite;
+    }
+
+    @keyframes roll {
+      from { transform: translateX(0) }
+      to { transform: translateX(-5403px) }
+    }
+
+    .dot {
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%,100% { opacity:1 }
+      50% { opacity:0.3 }
+    }
+
+    .t {
+      font-family: "Arial", "DejaVu Sans", sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      fill: #EAF5FF;
+      letter-spacing: 0.35px;
+      paint-order: stroke;
+      stroke: #8BCBFF;
+      stroke-width: 0.12px;
+      stroke-opacity: 0.2;
+    }
+
+    .separator {
+      fill: #36CFFF;
+      filter: url(#glow);
+    }
+  </style>
 </defs>
 
+<!-- Main background -->
 <rect width="1200" height="58" rx="8" fill="url(#tbg)"/>
-<rect x="0.5" y="0.5" width="1199" height="57" rx="8" fill="none" stroke="#1B2C4E"/>
+<rect width="1200" height="58" rx="8" fill="url(#grid)" opacity="0.65"/>
 
+<!-- Border -->
+<rect x="0.5" y="0.5" width="1199" height="57" rx="8"
+      fill="none" stroke="#24527E" stroke-width="1"/>
+
+<!-- Top and bottom neon accents -->
+<rect x="153" y="0" width="1047" height="1" fill="url(#accent)" opacity="0.9"/>
+<rect x="153" y="57" width="1047" height="1" fill="url(#accent)" opacity="0.65"/>
+
+<!-- Scrolling information -->
 <g mask="url(#soften)">
   <g class="roll">
-    <text class="t" x="168" y="34">Final-year Computer Science &amp; Engineering student at North South University, graduating October 2026  <tspan fill="#3E8CFF">&#9670;</tspan>  Python on the server side: Flask, Django, MongoDB, REST APIs, schema design that survives real query patterns  <tspan fill="#3E8CFF">&#9670;</tspan>  Real-time desktop systems with Electron, Socket.IO and peer-to-peer WebRTC  <tspan fill="#3E8CFF">&#9670;</tspan>  Applied AI: retrieval-augmented assistants over local documents, medical imaging, instance-aware object removal  <tspan fill="#3E8CFF">&#9670;</tspan>  Currently finishing LabDesk, my senior design capstone, and adding agentic AI to it  <tspan fill="#3E8CFF">&#9670;</tspan>  Bengali, English, Hindi  <tspan fill="#3E8CFF">&#9670;</tspan>  Open to entry-level software engineering roles in Dhaka  <tspan fill="#3E8CFF">&#9670;</tspan>  </text>
-    <text class="t" x="5571" y="34">Final-year Computer Science &amp; Engineering student at North South University, graduating October 2026  <tspan fill="#3E8CFF">&#9670;</tspan>  Python on the server side: Flask, Django, MongoDB, REST APIs, schema design that survives real query patterns  <tspan fill="#3E8CFF">&#9670;</tspan>  Real-time desktop systems with Electron, Socket.IO and peer-to-peer WebRTC  <tspan fill="#3E8CFF">&#9670;</tspan>  Applied AI: retrieval-augmented assistants over local documents, medical imaging, instance-aware object removal  <tspan fill="#3E8CFF">&#9670;</tspan>  Currently finishing LabDesk, my senior design capstone, and adding agentic AI to it  <tspan fill="#3E8CFF">&#9670;</tspan>  Bengali, English, Hindi  <tspan fill="#3E8CFF">&#9670;</tspan>  Open to entry-level software engineering roles in Dhaka  <tspan fill="#3E8CFF">&#9670;</tspan>  </text>
+
+    <text class="t" x="168" y="37">
+      Computer Science &amp; Engineering graduate, North South University, September 2026
+      <tspan class="separator"> ◆ </tspan>
+      Research Assistant at North South University, October 2026–Present
+      <tspan class="separator"> ◆ </tspan>
+      Python-focused software development, backend systems, databases and REST APIs
+      <tspan class="separator"> ◆ </tspan>
+      Real-time applications with Electron, Node.js, Express, Socket.IO and WebRTC
+      <tspan class="separator"> ◆ </tspan>
+      Applied AI, RAG systems, computer vision and medical image analysis
+      <tspan class="separator"> ◆ </tspan>
+      LabDesk — Best Innovative Idea Award, NSU CSE Capstone Showcase 2026
+      <tspan class="separator"> ◆ </tspan>
+      Bengali, English and Hindi
+      <tspan class="separator"> ◆ </tspan>
+      Open to entry-level software engineering opportunities
+      <tspan class="separator"> ◆ </tspan>
+    </text>
+
+    <text class="t" x="5571" y="37">
+      Computer Science &amp; Engineering graduate, North South University, September 2026
+      <tspan class="separator"> ◆ </tspan>
+      Research Assistant at North South University, October 2026–Present
+      <tspan class="separator"> ◆ </tspan>
+      Python-focused software development, backend systems, databases and REST APIs
+      <tspan class="separator"> ◆ </tspan>
+      Real-time applications with Electron, Node.js, Express, Socket.IO and WebRTC
+      <tspan class="separator"> ◆ </tspan>
+      Applied AI, RAG systems, computer vision and medical image analysis
+      <tspan class="separator"> ◆ </tspan>
+      LabDesk — Best Innovative Idea Award, NSU CSE Capstone Showcase 2026
+      <tspan class="separator"> ◆ </tspan>
+      Bengali, English and Hindi
+      <tspan class="separator"> ◆ </tspan>
+      Open to entry-level software engineering opportunities
+      <tspan class="separator"> ◆ </tspan>
+    </text>
+
   </g>
 </g>
 
-<rect x="0" y="0" width="152" height="58" fill="#050A16"/>
-<rect x="14" y="14" width="124" height="30" rx="6" fill="url(#tag)"/>
-<circle class="dot" cx="30" cy="29" r="4" fill="#03102A"/>
-<text x="42" y="34" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="12.5" font-weight="600" letter-spacing="1.6" fill="#03102A">ON AIR</text>
-<rect x="152" y="0" width="1" height="58" fill="#1B2C4E"/>
+<!-- Fixed ON AIR panel -->
+<rect x="0" y="0" width="152" height="58" fill="#040C19"/>
+<rect x="0" y="0" width="152" height="58" fill="url(#grid)" opacity="0.4"/>
+
+<rect x="13" y="13" width="126" height="32" rx="7"
+      fill="url(#tag)" stroke="#77D7FF" stroke-width="0.8"/>
+
+<rect x="13" y="13" width="126" height="32" rx="7"
+      fill="none" stroke="#B2E9FF" stroke-opacity="0.25"/>
+
+<circle class="dot" cx="30" cy="29" r="5"
+        fill="#07172C" stroke="#B5F5FF" stroke-width="1" filter="url(#glow)"/>
+
+<circle cx="30" cy="29" r="2.1" fill="#B5FFFF"/>
+
+<text x="43" y="35"
+      font-family="Arial, DejaVu Sans, sans-serif"
+      font-size="14"
+      font-weight="800"
+      letter-spacing="1.5"
+      fill="#03152E">ON AIR</text>
+
+<!-- Separator -->
+<rect x="151" y="0" width="1.5" height="58" fill="#39BFFF" opacity="0.7"/>
+<rect x="150" y="0" width="1" height="58" fill="#B5E9FF" opacity="0.2"/>
+
 </svg>
