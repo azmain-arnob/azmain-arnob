@@ -1,19 +1,320 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-label="Stack: Python, Java, C++, JavaScript, SQL, Flask, Django, Socket.IO, WebRTC, Electron, MongoDB, MySQL, SQLite, PyTorch, TensorFlow, scikit-learn, XGBoost, OpenCV, AWS, Git, Linux" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5MjcwY2Q5Yi1hMDIyLTQyYjYtYjI2Ny00OWVlNjVkMGNlOTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAdtXqn36Wxss2cgCrEGLB4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkOGFhN2E2MC1lOTBmLTQ4MDctOTMzYy1kYzhjMGRiOWY5MmRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoGDIKPx62Fk3kaXRzVkRlZAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggpU0Ov4c6lbnrLEg0GZl1vYPr3PAtS+KhsQ2nY7mqzCekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaC5Hu3G5hJJGD1MaeJ5/dVQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEvKO3WnPbwB9E9+CwN1AdpP6woAEHPZU0Nq1KxZIxw1ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQFjZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjkyNzBjZDliLWEwMjItNDJiNi1iMjY3LTQ5ZWU2NWQwY2U5OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjZlOTI5MjdhLWEzOWEtNDAxYy1iMDc4LTgwMDZjOGM0YzA5OHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCClTQ6/hzqVuessSDQZmXW9g+vc8C1L4qGxDadjuarMJ6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggVhehSHIW87k5zZbUumwhBgCeaKfmjnBP+pL1HIRPkIWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggTng0hrVpvW7TXxCMmDsd782JlNNBG/sI8sL2YfddVlZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAGzLe6dwyjb3R9r9anLtlDhBlLMIUsR0j5fAv3nXJ6WMuQ0clMHIrk1lvsQYjlZGoj5L8rLQ6PwIFpX2E9W7Rs=</c2pa:manifest></metadata>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="244" viewBox="0 0 1200 244"
+     role="img"
+     aria-label="TECHNOLOGY STACK: PROGRAMMING LANGUAGES, BACKEND, DATABASES, AI AND CLOUD TOOLS">
+
 <defs>
   <pattern id="sgrid" width="30" height="30" patternUnits="userSpaceOnUse">
-    <path d="M30 0H0V30" fill="none" stroke="#3E8CFF" stroke-opacity="0.07" stroke-width="0.6"/>
+    <path d="M30 0H0V30" fill="none" stroke="#3E8CFF"
+          stroke-opacity="0.09" stroke-width="0.6"/>
   </pattern>
-<style>
-.g0 {{ animation: gin 9s ease-out infinite; animation-delay: 0.00s }}
-.g1 {{ animation: gin 9s ease-out infinite; animation-delay: 0.18s }}
-.g2 {{ animation: gin 9s ease-out infinite; animation-delay: 0.36s }}
-.g3 {{ animation: gin 9s ease-out infinite; animation-delay: 0.54s }}
-.g4 {{ animation: gin 9s ease-out infinite; animation-delay: 0.72s }}
-  @keyframes gin { 0% {opacity:0} 8%,100% {opacity:1} }
-</style>
+
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#091831"/>
+    <stop offset="1" stop-color="#030914"/>
+  </linearGradient>
+
+  <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#102545"/>
+    <stop offset="1" stop-color="#09172C"/>
+  </linearGradient>
+
+  <style>
+    .g0 { animation: gin 9s ease-out infinite; animation-delay: 0s; }
+    .g1 { animation: gin 9s ease-out infinite; animation-delay: 0.18s; }
+    .g2 { animation: gin 9s ease-out infinite; animation-delay: 0.36s; }
+    .g3 { animation: gin 9s ease-out infinite; animation-delay: 0.54s; }
+    .g4 { animation: gin 9s ease-out infinite; animation-delay: 0.72s; }
+
+    @keyframes gin {
+      0% { opacity: 0; transform: translateY(5px); }
+      8%, 100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .category {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      fill: #69A9F5;
+    }
+
+    .name {
+      font-family: Arial, "DejaVu Sans", sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.35px;
+      fill: #E5F1FF;
+    }
+
+    .mark {
+      font-family: Arial, sans-serif;
+      font-size: 8px;
+      font-weight: 700;
+      text-anchor: middle;
+      dominant-baseline: middle;
+      fill: #061326;
+    }
+
+    .chip {
+      fill: url(#chip);
+      stroke: #29496F;
+      stroke-width: 1;
+    }
+  </style>
 </defs>
-<rect width="1200" height="244" rx="10" fill="#050A16"/>
+
+<!-- BACKGROUND -->
+<rect width="1200" height="244" rx="10" fill="url(#bg)"/>
 <rect width="1200" height="244" rx="10" fill="url(#sgrid)"/>
-<rect x="0.5" y="0.5" width="1199" height="243" rx="10" fill="none" stroke="#1B2C4E"/>
-<text x="24" y="45" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11" letter-spacing="2" fill="#4E8BE0" class="g0">LANGUAGES</text><g class="g0"><rect x="168.0" y="30" width="68.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="181.0" cy="44" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="190.0" y="48" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Python</text></g><g class="g0"><rect x="244.0" y="30" width="54.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="257.0" cy="44" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="266.0" y="48" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Java</text></g><g class="g0"><rect x="306.0" y="30" width="47.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="319.0" cy="44" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="328.0" y="48" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">C++</text></g><g class="g0"><rect x="361.0" y="30" width="96.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="374.0" cy="44" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="383.0" y="48" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">JavaScript</text></g><g class="g0"><rect x="465.0" y="30" width="47.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="478.0" cy="44" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="487.0" y="48" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">SQL</text></g><text x="24" y="85" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11" letter-spacing="2" fill="#4E8BE0" class="g1">BACKEND &amp; WEB</text><g class="g1"><rect x="168.0" y="70" width="61.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="181.0" cy="84" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="190.0" y="88" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Flask</text></g><g class="g1"><rect x="237.0" y="70" width="68.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="250.0" cy="84" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="259.0" y="88" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Django</text></g><g class="g1"><rect x="313.0" y="70" width="89.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="326.0" cy="84" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="335.0" y="88" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">REST APIs</text></g><g class="g1"><rect x="410.0" y="70" width="89.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="423.0" cy="84" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="432.0" y="88" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Socket.IO</text></g><g class="g1"><rect x="507.0" y="70" width="68.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="520.0" cy="84" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="529.0" y="88" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">WebRTC</text></g><g class="g1"><rect x="583.0" y="70" width="82.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="596.0" cy="84" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="605.0" y="88" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Electron</text></g><g class="g1"><rect x="673.0" y="70" width="68.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="686.0" cy="84" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="695.0" y="88" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Jinja2</text></g><g class="g1"><rect x="749.0" y="70" width="82.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="762.0" cy="84" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="771.0" y="88" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Tailwind</text></g><text x="24" y="125" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11" letter-spacing="2" fill="#4E8BE0" class="g2">DATA</text><g class="g2"><rect x="168.0" y="110" width="75.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="181.0" cy="124" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="190.0" y="128" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">MongoDB</text></g><g class="g2"><rect x="251.0" y="110" width="61.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="264.0" cy="124" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="273.0" y="128" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">MySQL</text></g><g class="g2"><rect x="320.0" y="110" width="68.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="333.0" cy="124" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="342.0" y="128" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">SQLite</text></g><g class="g2"><rect x="396.0" y="110" width="117.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="409.0" cy="124" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="418.0" y="128" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Schema design</text></g><g class="g2"><rect x="521.0" y="110" width="110.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="534.0" cy="124" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="543.0" y="128" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Query tuning</text></g><text x="24" y="165" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11" letter-spacing="2" fill="#4E8BE0" class="g3">AI &amp; ML</text><g class="g3"><rect x="168.0" y="150" width="75.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="181.0" cy="164" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="190.0" y="168" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">PyTorch</text></g><g class="g3"><rect x="251.0" y="150" width="96.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="264.0" cy="164" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="273.0" y="168" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">TensorFlow</text></g><g class="g3"><rect x="355.0" y="150" width="110.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="368.0" cy="164" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="377.0" y="168" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">scikit-learn</text></g><g class="g3"><rect x="473.0" y="150" width="75.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="486.0" cy="164" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="495.0" y="168" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">XGBoost</text></g><g class="g3"><rect x="556.0" y="150" width="68.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="569.0" cy="164" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="578.0" y="168" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">OpenCV</text></g><g class="g3"><rect x="632.0" y="150" width="47.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="645.0" cy="164" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="654.0" y="168" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">RAG</text></g><g class="g3"><rect x="687.0" y="150" width="96.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="700.0" cy="164" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="709.0" y="168" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Vector DBs</text></g><g class="g3"><rect x="791.0" y="150" width="131.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="804.0" cy="164" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="813.0" y="168" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">LLM integration</text></g><text x="24" y="205" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11" letter-spacing="2" fill="#4E8BE0" class="g4">CLOUD &amp; TOOLS</text><g class="g4"><rect x="168.0" y="190" width="47.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="181.0" cy="204" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="190.0" y="208" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">AWS</text></g><g class="g4"><rect x="223.0" y="190" width="47.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="236.0" cy="204" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="245.0" y="208" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Git</text></g><g class="g4"><rect x="278.0" y="190" width="61.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="291.0" cy="204" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="300.0" y="208" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Linux</text></g><g class="g4"><rect x="347.0" y="190" width="61.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="360.0" cy="204" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="369.0" y="208" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Colab</text></g><g class="g4"><rect x="416.0" y="190" width="131.0" height="27" rx="7" fill="#0C1A34" stroke="#22406E"/><circle cx="429.0" cy="204" r="2.6" fill="#7FE3FF" fill-opacity="0.8"/><text x="438.0" y="208" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="11.5" letter-spacing="0.4" fill="#BDD4F2">Agile / PR flow</text></g>
+<rect x="0.5" y="0.5" width="1199" height="243" rx="10"
+      fill="none" stroke="#24466F"/>
+
+<!-- ROW 1: LANGUAGES -->
+<g class="g0">
+  <text class="category" x="24" y="47">LANGUAGES</text>
+
+  <g transform="translate(168 30)">
+    <rect class="chip" width="82" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#FFD43B"/>
+    <text class="mark" x="14" y="15">PY</text>
+    <text class="name" x="29" y="19">PYTHON</text>
+  </g>
+
+  <g transform="translate(260 30)">
+    <rect class="chip" width="72" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#E76F00"/>
+    <text class="mark" x="14" y="15">J</text>
+    <text class="name" x="29" y="19">JAVA</text>
+  </g>
+
+  <g transform="translate(342 30)">
+    <rect class="chip" width="70" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#659AD2"/>
+    <text class="mark" x="14" y="15">C+</text>
+    <text class="name" x="29" y="19">C++</text>
+  </g>
+
+  <g transform="translate(422 30)">
+    <rect class="chip" width="118" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#F7DF1E"/>
+    <text class="mark" x="14" y="15">JS</text>
+    <text class="name" x="29" y="19">JAVASCRIPT</text>
+  </g>
+
+  <g transform="translate(550 30)">
+    <rect class="chip" width="67" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#6BA5D7"/>
+    <text class="mark" x="14" y="15">DB</text>
+    <text class="name" x="29" y="19">SQL</text>
+  </g>
+</g>
+
+<!-- ROW 2: BACKEND & WEB -->
+<g class="g1">
+  <text class="category" x="24" y="87">BACKEND &amp; WEB</text>
+
+  <g transform="translate(168 70)">
+    <rect class="chip" width="73" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#FFFFFF"/>
+    <text class="mark" x="14" y="15">FL</text>
+    <text class="name" x="29" y="19">FLASK</text>
+  </g>
+
+  <g transform="translate(251 70)">
+    <rect class="chip" width="83" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#44B78B"/>
+    <text class="mark" x="14" y="15">DJ</text>
+    <text class="name" x="29" y="19">DJANGO</text>
+  </g>
+
+  <g transform="translate(344 70)">
+    <rect class="chip" width="103" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#72B7F2"/>
+    <text class="mark" x="14" y="15">API</text>
+    <text class="name" x="29" y="19">REST APIS</text>
+  </g>
+
+  <g transform="translate(457 70)">
+    <rect class="chip" width="108" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#FFFFFF"/>
+    <text class="mark" x="14" y="15">S</text>
+    <text class="name" x="29" y="19">SOCKET.IO</text>
+  </g>
+
+  <g transform="translate(575 70)">
+    <rect class="chip" width="94" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#9CDAF5"/>
+    <text class="mark" x="14" y="15">RTC</text>
+    <text class="name" x="29" y="19">WEBRTC</text>
+  </g>
+
+  <g transform="translate(679 70)">
+    <rect class="chip" width="103" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#9FEAF0"/>
+    <text class="mark" x="14" y="15">EL</text>
+    <text class="name" x="29" y="19">ELECTRON</text>
+  </g>
+
+  <g transform="translate(792 70)">
+    <rect class="chip" width="83" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#E5C9A8"/>
+    <text class="mark" x="14" y="15">J2</text>
+    <text class="name" x="29" y="19">JINJA2</text>
+  </g>
+
+  <g transform="translate(885 70)">
+    <rect class="chip" width="111" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#38BDF8"/>
+    <text class="mark" x="14" y="15">TW</text>
+    <text class="name" x="29" y="19">TAILWIND</text>
+  </g>
+</g>
+
+<!-- ROW 3: DATA -->
+<g class="g2">
+  <text class="category" x="24" y="127">DATA</text>
+
+  <g transform="translate(168 110)">
+    <rect class="chip" width="96" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#4DB33D"/>
+    <text class="mark" x="14" y="15">M</text>
+    <text class="name" x="29" y="19">MONGODB</text>
+  </g>
+
+  <g transform="translate(274 110)">
+    <rect class="chip" width="83" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#00758F"/>
+    <text class="mark" x="14" y="15">MY</text>
+    <text class="name" x="29" y="19">MYSQL</text>
+  </g>
+
+  <g transform="translate(367 110)">
+    <rect class="chip" width="82" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#74A9D8"/>
+    <text class="mark" x="14" y="15">SQ</text>
+    <text class="name" x="29" y="19">SQLITE</text>
+  </g>
+
+  <g transform="translate(459 110)">
+    <rect class="chip" width="125" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#7BB9FF"/>
+    <text class="mark" x="14" y="15">SD</text>
+    <text class="name" x="29" y="19">SCHEMA DESIGN</text>
+  </g>
+
+  <g transform="translate(594 110)">
+    <rect class="chip" width="117" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#A6C8F0"/>
+    <text class="mark" x="14" y="15">QT</text>
+    <text class="name" x="29" y="19">QUERY TUNING</text>
+  </g>
+</g>
+
+<!-- ROW 4: AI & ML -->
+<g class="g3">
+  <text class="category" x="24" y="167">AI &amp; ML</text>
+
+  <g transform="translate(168 150)">
+    <rect class="chip" width="94" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#EE4C2C"/>
+    <text class="mark" x="14" y="15">PT</text>
+    <text class="name" x="29" y="19">PYTORCH</text>
+  </g>
+
+  <g transform="translate(272 150)">
+    <rect class="chip" width="118" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#FF9A00"/>
+    <text class="mark" x="14" y="15">TF</text>
+    <text class="name" x="29" y="19">TENSORFLOW</text>
+  </g>
+
+  <g transform="translate(400 150)">
+    <rect class="chip" width="120" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#F5A623"/>
+    <text class="mark" x="14" y="15">SK</text>
+    <text class="name" x="29" y="19">SCIKIT-LEARN</text>
+  </g>
+
+  <g transform="translate(530 150)">
+    <rect class="chip" width="100" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#179C8C"/>
+    <text class="mark" x="14" y="15">XG</text>
+    <text class="name" x="29" y="19">XGBOOST</text>
+  </g>
+
+  <g transform="translate(640 150)">
+    <rect class="chip" width="91" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#5C9ECA"/>
+    <text class="mark" x="14" y="15">CV</text>
+    <text class="name" x="29" y="19">OPENCV</text>
+  </g>
+
+  <g transform="translate(741 150)">
+    <rect class="chip" width="70" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#B38BFF"/>
+    <text class="mark" x="14" y="15">RG</text>
+    <text class="name" x="29" y="19">RAG</text>
+  </g>
+
+  <g transform="translate(821 150)">
+    <rect class="chip" width="100" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#65C9FF"/>
+    <text class="mark" x="14" y="15">VD</text>
+    <text class="name" x="29" y="19">VECTOR DBS</text>
+  </g>
+
+  <g transform="translate(931 150)">
+    <rect class="chip" width="133" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#B69CFF"/>
+    <text class="mark" x="14" y="15">LL</text>
+    <text class="name" x="29" y="19">LLM INTEGRATION</text>
+  </g>
+</g>
+
+<!-- ROW 5: CLOUD & TOOLS -->
+<g class="g4">
+  <text class="category" x="24" y="207">CLOUD &amp; TOOLS</text>
+
+  <g transform="translate(168 190)">
+    <rect class="chip" width="70" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#FF9900"/>
+    <text class="mark" x="14" y="15">AWS</text>
+    <text class="name" x="29" y="19">AWS</text>
+  </g>
+
+  <g transform="translate(248 190)">
+    <rect class="chip" width="68" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#F05032"/>
+    <text class="mark" x="14" y="15">G</text>
+    <text class="name" x="29" y="19">GIT</text>
+  </g>
+
+  <g transform="translate(326 190)">
+    <rect class="chip" width="82" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#E5E5E5"/>
+    <text class="mark" x="14" y="15">LX</text>
+    <text class="name" x="29" y="19">LINUX</text>
+  </g>
+
+  <g transform="translate(418 190)">
+    <rect class="chip" width="82" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#F9AB00"/>
+    <text class="mark" x="14" y="15">CO</text>
+    <text class="name" x="29" y="19">COLAB</text>
+  </g>
+
+  <g transform="translate(510 190)">
+    <rect class="chip" width="137" height="29" rx="7"/>
+    <circle cx="14" cy="14.5" r="9" fill="#79C8FF"/>
+    <text class="mark" x="14" y="15">AG</text>
+    <text class="name" x="29" y="19">AGILE / PR FLOW</text>
+  </g>
+</g>
+
+<!-- FOOTER ACCENT -->
+<rect x="24" y="230" width="1152" height="1" fill="#24527E" opacity="0.7"/>
+<rect x="24" y="230" width="180" height="1" fill="#38BFFF"/>
+
 </svg>
